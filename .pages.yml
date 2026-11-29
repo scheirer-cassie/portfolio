@@ -230,6 +230,11 @@ content:
     path: _data/site.json
     format: json
     fields:
+      - name: live
+        label: Site is live
+        description: Off shows only a "coming soon" page at cassmakes.com. Turn on to publish the whole site (about a minute after saving).
+        type: boolean
+        default: false
       - name: name
         label: Name
         type: string

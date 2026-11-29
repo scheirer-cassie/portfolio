@@ -43,9 +43,18 @@ export default function (eleventyConfig) {
   });
 
   // ---- files -------------------------------------------------------------
-  eleventyConfig.addPassthroughCopy({ "src/assets": "assets" });
-  eleventyConfig.addPassthroughCopy({ "src/static": "/" }); // cv.pdf, portrait, CNAME
-  eleventyConfig.addPassthroughCopy("src/images"); // uploads from Pages CMS, kept at /src/images/… so social previews can link them
+  // "Site is live" switch (site.json "live", in Pages CMS → Site settings).
+  // Off: the published site is only a coming-soon page. `npm start` always shows everything.
+  const live = site.live !== false || process.env.ELEVENTY_RUN_MODE === "serve";
+  eleventyConfig.addGlobalData("live", live);
+  eleventyConfig.addPassthroughCopy({ "src/static": "/" }); // CNAME (keeps cassmakes.com), cv.pdf
+  if (live) {
+    eleventyConfig.addPassthroughCopy({ "src/assets": "assets" });
+    eleventyConfig.addPassthroughCopy("src/images"); // uploads from Pages CMS, kept at /src/images/… so social previews can link them
+    eleventyConfig.ignores.add("src/coming-soon/**");
+  } else {
+    for (const g of ["content/**", "src/pages/**"]) eleventyConfig.ignores.add(g);
+  }
   eleventyConfig.addWatchTarget("src/assets/");
   eleventyConfig.ignores.add("README.md");
   eleventyConfig.ignores.add("PLAN.md");

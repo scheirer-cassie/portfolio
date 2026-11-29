@@ -1,0 +1,41 @@
+---
+pagination:
+  data: comingSoonPages
+  size: 1
+  alias: out
+permalink: "{{ out }}"
+comingSoonPages: ["index.html", "404.html"]
+eleventyExcludeFromCollections: true
+---
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>{{ site.name }} — coming soon</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;700&display=swap">
+<style>
+  :root { --ink: #111; --quiet: #555; --bg: #f4f4f0; --rule: #111; }
+  @media (prefers-color-scheme: dark) { :root { --ink: #eee; --quiet: #aaa; --bg: #151515; --rule: #eee; } }
+  html { background: var(--bg); color: var(--ink); }
+  body { margin: 0; min-height: 100vh; display: grid; place-items: center; font-family: "IBM Plex Mono", ui-monospace, monospace; font-size: 18px; line-height: 1.6; }
+  main { padding: 48px 24px; max-width: 34rem; }
+  h1 { font-size: 32px; margin: 0 0 4px; }
+  .path { color: var(--quiet); margin: 0 0 24px; border-bottom: 1px solid var(--rule); padding-bottom: 8px; }
+  p { margin: 0 0 12px; }
+  .meta { color: var(--quiet); font-size: 15px; }
+</style>
+</head>
+<body>
+<main>
+<h1>{{ site.name }}</h1>
+<p class="path">~/coming-soon.txt</p>
+{%- for line in site.tagline %}<p>{{ line }}</p>{% endfor %}
+<p>New site coming soon.</p>
+<p class="meta">{{ site.email_display }}</p>
+</main>
+</body>
+</html>
