@@ -2,8 +2,9 @@
 layout: doc.njk
 ---
 {%- from "macros.njk" import pic, feedRow -%}
-<p class="rfile">{{ slug }}/README.txt</p>
+<header class="mhead">
 <h1 class="dtitle">{{ title }}</h1>
+</header>
 <dl class="rdl">
 <dt>YEARS</dt><dd>{{ { years: years, start: start, end: end } | years }}</dd>
 {%- set mediaList = medium | aslist %}
@@ -71,3 +72,5 @@ layout: doc.njk
 <a class="lnk" href="{{ nb.next.url }}" rel="next">{{ nb.next.data.title }} →</a>
 </nav>
 {%- endif %}
+
+<footer class="mfoot">{% include "pathbar.njk" %}</footer>

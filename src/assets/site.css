@@ -246,3 +246,24 @@ h1, h2, h3, .name, .path, .hello, .dtitle, .sect, .ptitle, .feedh h2 { font-fami
 /* interactive filter: a [ ] / [x] toggle */
 .itoggle::before { content: "[ ] "; white-space: pre; }
 .itoggle[aria-pressed="true"]::before { content: "[x] "; }
+
+/* ---------- minimal project page (same look as the coming-soon page) ---------- */
+.doc.minimal {
+  background: none; border: 0; padding: 0;
+  max-width: 46rem; gap: 22px;
+}
+.minimal .mhead { border-bottom: 1px solid var(--ink); padding-bottom: 10px; }
+.minimal .dtitle { font-size: var(--fs-path); line-height: 1.2; }
+.minimal .mfoot { margin-top: 8px; }
+.minimal .pathbar { border: 0; padding: 0; }
+.minimal .path { font-size: var(--fs-body); font-weight: 400; color: var(--ink-quiet); }
+.minimal .path a { color: var(--ink-quiet); }
+.minimal .path a:hover { color: var(--ink); text-decoration: underline; }
+.minimal .rdl { grid-template-columns: 100px minmax(0, 1fr); gap: 6px 16px; padding: 0; font-size: 15px; }
+.minimal .rdl dt { font-weight: 700; color: var(--ink); text-transform: lowercase; }
+.minimal .sect { margin: 14px 0 -8px; font-size: var(--fs-body); color: var(--ink); }
+.minimal .rq { background: none; border-left: 1px solid var(--ink); padding: 2px 0 2px 16px; font-style: italic; }
+.minimal .prose { max-width: none; }
+.minimal .prose blockquote { background: none; border-left: 1px solid var(--ink); }
+.minimal .related { border: 0; }
+.minimal .pn { border-top: 1px solid var(--ink); }

@@ -14,6 +14,7 @@ const cat = (data) => (data.categories || ["misc"])[0];
 
 export default {
   layout: "project.njk",
+  minimal: true, // plain single-column page; the path sits under the title
   eleventyComputed: {
     slug: slugOf,
     permalink: (data) => `/projects/${cat(data)}/${slugOf(data)}/`,

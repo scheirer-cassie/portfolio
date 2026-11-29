@@ -2,7 +2,9 @@
 layout: base.njk
 ---
 {#- The white README page shared by project pages and update posts. -#}
+{%- if not minimal %}
 <a class="lnk cdup" href="{{ cdup }}"{% if cdup.startsWith('/projects/') %} data-idx{% endif %}>cd ..</a>
-<article class="doc">
+{%- endif %}
+<article class="doc{% if minimal %} minimal{% endif %}">
 {{ content | safe }}
 </article>

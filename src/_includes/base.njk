@@ -36,7 +36,7 @@
 <div class="wrap">
 {% include "nav.njk" %}
 <main id="main" class="content">
-{% if pathbar %}{% include "pathbar.njk" %}{% endif %}
+{% if pathbar and not minimal %}{% include "pathbar.njk" %}{% endif %}
 {{ content | safe }}</main>
 </div>
 </body>
