@@ -123,6 +123,17 @@ content:
         options:
           media: images
           multiple: true
+      - name: list_text
+        label: "Collection: text list"
+        description: For collections that are just words, like band names. One per line. Leave empty to hide.
+        type: text
+      - name: photos
+        label: "Collection: photos"
+        description: For collections that are just photos. Shown uncropped, in this order. Leave empty to hide.
+        type: image
+        options:
+          media: images
+          multiple: true
       - name: outputs
         label: Outputs
         description: Papers, exhibitions, talks, press. Leave empty to hide this section.
@@ -148,6 +159,92 @@ content:
         options:
           format: markdown
           media: images
+
+  # ------------------------------------------------- collections of objects
+  # Each entry is a folder of objects, one file per object. The folder name must match the file
+  # name of its project (content/collections/cameras ↔ projects/…/cameras.md).
+  # Every field here shows as a row on the object's page; add, rename or reorder them freely.
+  # To start another collection: copy the whole "cameras" block and change name, label, path and fields.
+  - name: collections
+    label: Collections
+    type: group
+    items:
+      - name: cameras
+        label: Cameras
+        type: collection
+        path: content/collections/cameras
+        format: yaml-frontmatter
+        filename: "{primary}.md"
+        view:
+          fields: [title, maker, year, kind]
+          primary: title
+          sort: [title, year, maker]
+          search: [title, maker, kind, format]
+          default:
+            sort: title
+            order: asc
+        fields:
+          - name: title
+            label: Name
+            type: string
+            required: true
+          - name: images
+            label: Photos
+            description: The first one is the thumbnail.
+            type: image
+            options:
+              media: images
+              multiple: true
+          - name: maker
+            label: Maker
+            type: string
+          - name: year
+            label: Year
+            description: When it was made, e.g. 1965 or "c. 1965".
+            type: string
+          - name: kind
+            label: Kind
+            type: select
+            options:
+              values: [still film, instant, digital, movie, video, lens, other]
+          - name: format
+            label: Format
+            description: e.g. 35mm, 120, Super 8.
+            type: string
+          - name: lens
+            label: Lens
+            type: string
+          - name: condition
+            label: Condition
+            type: select
+            options:
+              values: [works, needs repair, untested, display only]
+          - name: price
+            label: Price
+            description: As it should read, e.g. "$45" or "gift".
+            type: string
+          - name: acquired
+            label: Acquired
+            description: When and where, e.g. "2022, Chelsea Flea".
+            type: string
+          - name: details
+            label: Anything else
+            description: Extra rows just for this one, e.g. Serial number / 12345.
+            type: object
+            list: true
+            fields:
+              - name: label
+                label: Label
+                type: string
+              - name: value
+                label: Value
+                type: string
+          - name: body
+            label: Notes
+            type: rich-text
+            options:
+              format: markdown
+              media: images
 
   # ----------------------------------------------------------------- updates
   - name: updates

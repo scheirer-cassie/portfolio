@@ -26,7 +26,12 @@ layout: doc.njk
 <dt>THEMES</dt><dd class="ptags">{% for k in themeList %}<a href="/projects/?theme={{ k | mediaslug }}" data-idx>{{ k }}</a>{% if not loop.last %}, {% endif %}{% endfor %}</dd>
 {%- endif %}
 </dl>
+{%- set things = collections.items | inFolder(slug) %}
+{%- set entries = list_text | lines %}
+{%- set shots = photos | aslist %}
+{%- if hero or not (things.length or entries.length or shots.length) %}{# no empty box above a full collection #}
 {{ pic(hero, page.inputPath, hero_alt or title, "hero", tint, "(min-width: 1200px) 840px, 100vw", "hero image") }}
+{%- endif %}
 
 {%- if research_question %}
 <h2 class="sect">## research question</h2>
@@ -38,6 +43,35 @@ layout: doc.njk
 {%- if content | trim %}{{ content | safe }}{% else %}<p>{{ summary }}</p>{% endif %}
 </div>
 
+
+{#- collection contents: any of these shows up once it has something in it -#}
+{%- if things.length %}
+<h2 class="sect">## {{ title | lower }} ({{ things.length }})</h2>
+<ul class="things">
+{%- for i in things %}
+<li><a href="{{ i.url }}">{{ pic(i.data.images | aslist | first, i.inputPath, i.data.title, "sq", "#e4e4e4", "(min-width: 900px) 240px, 50vw") }}<span class="tname">{{ i.data.title }}</span></a>{% if i.data.year %}<span class="meta">{{ i.data.year }}</span>{% endif %}</li>
+{%- endfor %}
+</ul>
+{%- endif %}
+
+{%- if entries.length %}
+<h2 class="sect">## {{ title | lower }} ({{ entries.length }})</h2>
+<ul class="names">
+{%- for l in entries %}
+<li>{{ l }}</li>
+{%- endfor %}
+</ul>
+{%- endif %}
+
+{%- if shots.length %}
+<h2 class="sect">## photos ({{ shots.length }})</h2>
+<div class="mason" data-mason>
+{%- for img in shots %}
+{%- set full = img | imgSrc(page.inputPath) %}
+<a class="imglink" href="{{ full or page.url }}">{{ pic(img, page.inputPath, title + " — photo " + loop.index, "whole", "#e4e4e4", "(min-width: 900px) 360px, 100vw") }}</a>
+{%- endfor %}
+</div>
+{%- endif %}
 
 {%- if process and process.length %}
 <h2 class="sect">## process</h2>

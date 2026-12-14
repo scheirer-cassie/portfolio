@@ -1,5 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
+import yaml from "js-yaml";
 import { HtmlBasePlugin } from "@11ty/eleventy";
 import pluginRss from "@11ty/eleventy-plugin-rss";
 import { eleventyImageTransformPlugin } from "@11ty/eleventy-img";
@@ -27,6 +28,19 @@ const byNewest = (a, b) =>
   (Number(b.data.start) || 0) - (Number(a.data.start) || 0) ||
   String(a.data.title).localeCompare(String(b.data.title));
 const byDateDesc = (a, b) => b.date - a.date || b.inputPath.localeCompare(a.inputPath);
+
+// Collections of objects (content/collections/<folder>/). Their fields are read from the forms
+// in .pages.yml, so adding a field or a whole new collection there is all the site needs.
+const flatten = (entries) => (entries || []).flatMap((e) => (e.type === "group" ? flatten(e.items) : [e]));
+const itemFields = {};
+for (const e of flatten(yaml.load(fs.readFileSync("./.pages.yml", "utf8")).content)) {
+  const m = String(e.path || "").match(/^content\/collections\/([^/]+)\/?$/);
+  if (m) itemFields[m[1]] = (e.fields || []).filter(
+    (f) => f.name !== "title" && f.name !== "body" && !f.hidden && !["image", "object", "rich-text"].includes(f.type)
+  );
+}
+// "1965", 1965 and "c. 1965" all sort as 1965
+const yearOf = (v) => Number((String(v ?? "").match(/\d{4}/) || [0])[0]);
 
 export default function (eleventyConfig) {
   // ---- plugins -----------------------------------------------------------
@@ -93,6 +107,12 @@ export default function (eleventyConfig) {
     return [...used.entries()].map(([slug, name]) => ({ slug, name }))
       .sort((a, b) => rank(a.name) - rank(b.name) || a.name.localeCompare(b.name));
   });
+  // things inside collections (one camera, …), newest first like everything else
+  eleventyConfig.addCollection("items", (api) =>
+    api.getFilteredByGlob("content/collections/*/*.md").sort(
+      (a, b) => yearOf(b.data.year) - yearOf(a.data.year) || String(a.data.title).localeCompare(String(b.data.title))
+    )
+  );
   eleventyConfig.addCollection("about", (api) => api.getFilteredByGlob("content/about.md"));
 
   // ---- filters -----------------------------------------------------------
@@ -109,6 +129,22 @@ export default function (eleventyConfig) {
     if (end === "present") return `${start}–now`;
     return String(end) === String(start) ? String(start) : `${start}–${end}`;
   });
+
+  eleventyConfig.addFilter("inFolder", (items, folder) =>
+    (items || []).filter((i) => i.data.inCollection === folder)
+  );
+  // label/value rows for an item page: the form's fields, then the free-form "details" list
+  eleventyConfig.addFilter("itemRows", function (folder) {
+    const data = this.ctx;
+    const show = (v) => (v === true ? "yes" : v === false ? "no" : asList(v).join(", "));
+    return [
+      ...(itemFields[folder] || []).map((f) => ({ label: f.label || f.name, value: show(data[f.name]) })),
+      ...asList(data.details).map((d) => ({ label: d.label, value: show(d.value) })),
+    ].filter((r) => r.label && r.value !== "");
+  });
+  eleventyConfig.addFilter("lines", (text) =>
+    String(text ?? "").split(/\r?\n/).map((l) => l.trim()).filter(Boolean)
+  );
 
   eleventyConfig.addFilter("isOngoing", (data) => isOngoing(data || {}));
 

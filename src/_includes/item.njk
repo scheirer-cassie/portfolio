@@ -1,0 +1,32 @@
+---
+layout: doc.njk
+---
+{#- One thing inside a collection, e.g. a single camera. Rows come from the collection's form in .pages.yml. -#}
+{%- from "macros.njk" import pic -%}
+<header class="mhead">
+<h1 class="dtitle">{{ title }}</h1>
+</header>
+{%- set rows = inCollection | itemRows %}
+{%- if rows.length %}
+<dl class="rdl idl">
+{%- for r in rows %}
+<dt>{{ r.label }}</dt><dd>{{ r.value }}</dd>
+{%- endfor %}
+</dl>
+{%- endif %}
+{%- for img in images | aslist %}
+{{ pic(img, page.inputPath, title + (" — photo " + loop.index if loop.index > 1 else ""), "whole", null, "(min-width: 1200px) 736px, 100vw") }}
+{%- endfor %}
+{%- if content | trim %}
+<div class="prose">{{ content | safe }}</div>
+{%- endif %}
+
+{%- set nb = collections.items | inFolder(inCollection) | neighbours(page.url) %}
+{%- if nb %}
+<nav class="pn" aria-label="More in this collection">
+<a class="lnk" href="{{ nb.prev.url }}" rel="prev">← {{ nb.prev.data.title }}</a>
+<a class="lnk" href="{{ nb.next.url }}" rel="next">{{ nb.next.data.title }} →</a>
+</nav>
+{%- endif %}
+
+<footer class="mfoot">{% include "pathbar.njk" %}</footer>
