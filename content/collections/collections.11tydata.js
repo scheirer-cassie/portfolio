@@ -18,10 +18,10 @@ const parentCat = (name) => {
 };
 const base = (data) => `projects/${parentCat(folder(data))}/${folder(data)}/`;
 
-// "Canon" + "AE-1" → "Canon AE-1" (unless the name already starts with the brand)
+// "Canon" + "AE-1" → "Canon AE-1" (unless the name already starts with the brand; a leading "The" is dropped)
 const fullName = ({ brand, title }) => {
   const b = String(brand ?? "").trim(), t = String(title ?? "");
-  return b && !t.toLowerCase().startsWith(b.toLowerCase()) ? `${b} ${t}` : t;
+  return b && !t.toLowerCase().startsWith(b.toLowerCase()) ? `${b} ${t.replace(/^The /, "")}` : t;
 };
 
 export default {

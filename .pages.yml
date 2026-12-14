@@ -211,7 +211,7 @@ content:
             label: Functional
             type: select
             options:
-              values: ["yes", "no", partly, untested]
+              values: ["yes", "no", ish, potentially, untested]
           - name: film_exists
             label: Film exists
             description: Can you still buy film for it?
