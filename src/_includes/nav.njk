@@ -29,24 +29,8 @@
 </div>
 <ul class="kids leaves{% if not catOpen %} closed{% endif %}" id="f-{{ cat }}">
 {%- for p in collections.projects | inCategory(cat) %}{# newest first #}
-{%- set things = collections.items | inFolder(p.data.slug) %}
-{%- if things.length %}{# a collection of objects is one more folder #}
-{%- set fid = cat + "-" + p.data.slug %}
-{%- set thingsOpen = catOpen and url.startsWith(p.url) %}
-<li class="folder" data-folder="{{ fid }}"{% if thingsOpen %} data-current{% endif %}>
-<div class="row{% if p.url == url %} here{% endif %}">
-<button type="button" class="tog" aria-expanded="{{ 'true' if thingsOpen else 'false' }}" aria-controls="f-{{ fid }}"><span class="mk" aria-hidden="true"></span><span class="sr">show or hide {{ p.data.title }}</span></button>
-<a href="{{ p.url }}"{% if p.url == url %} aria-current="page"{% endif %}>{{ p.data.title }}/</a>
-</div>
-<ul class="kids leaves{% if not thingsOpen %} closed{% endif %}" id="f-{{ fid }}">
-{%- for i in things %}
-<li><a href="{{ i.url }}"{% if i.url == url %} class="here" aria-current="page"{% endif %}>{{ i.data.title }}</a></li>
-{%- endfor %}
-</ul>
-</li>
-{%- else %}
-<li><a href="{{ p.url }}"{% if p.url == url %} class="here" aria-current="page"{% endif %}>{{ p.data.title }}{% if cat in site.nav_years %} ({{ p.data.start }}){% endif %}</a></li>
-{%- endif %}
+{#- startsWith: a collection stays marked while you're on one of its items #}
+<li><a href="{{ p.url }}"{% if url.startsWith(p.url) %} class="here" aria-current="{{ 'page' if p.url == url else 'true' }}"{% endif %}>{{ p.data.title }}{% if cat in site.nav_years %} ({{ p.data.start }}){% endif %}</a></li>
 {%- endfor %}
 </ul>
 </li>
