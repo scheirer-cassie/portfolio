@@ -176,18 +176,14 @@ content:
         format: yaml-frontmatter
         filename: "{primary}.md"
         view:
-          fields: [title, maker, year, kind]
+          fields: [title, brand, year, functional]
           primary: title
-          sort: [title, year, maker]
-          search: [title, maker, kind, format]
+          sort: [title, brand, year]
+          search: [title, brand, film]
           default:
             sort: title
             order: asc
         fields:
-          - name: title
-            label: Name
-            type: string
-            required: true
           - name: images
             label: Photos
             description: The first one is the thumbnail.
@@ -195,52 +191,51 @@ content:
             options:
               media: images
               multiple: true
-          - name: maker
-            label: Maker
+          - name: brand
+            label: Brand
             type: string
-          - name: year
-            label: Year
-            description: When it was made, e.g. 1965 or "c. 1965".
+          - name: title
+            label: Name
+            description: The model, e.g. "AE-1". The site shows it after the brand ("Canon AE-1").
             type: string
-          - name: kind
-            label: Kind
+            required: true
+          - name: year # the site sorts by the year in here
+            label: Release date
+            description: e.g. 1976, "April 1976" or "c. 1955".
+            type: string
+          - name: film
+            label: Film/card type
+            description: e.g. 35mm, 120, SD card.
+            type: string
+          - name: functional
+            label: Functional
             type: select
             options:
-              values: [still film, instant, digital, movie, video, lens, other]
-          - name: format
-            label: Format
-            description: e.g. 35mm, 120, Super 8.
-            type: string
-          - name: lens
-            label: Lens
-            type: string
-          - name: condition
-            label: Condition
+              values: ["yes", "no", partly, untested]
+          - name: film_exists
+            label: Film exists
+            description: Can you still buy film for it?
             type: select
             options:
-              values: [works, needs repair, untested, display only]
-          - name: price
-            label: Price
+              values: ["yes", "no", n/a]
+          - name: og_price
+            label: Body OG price
+            description: As it should read, e.g. "$81".
+            type: string
+          - name: adjusted_price
+            label: Price inflation adjusted
+            description: As it should read, e.g. "$450".
+            type: string
+          - name: bought_for
+            label: Bought for
             description: As it should read, e.g. "$45" or "gift".
             type: string
-          - name: acquired
-            label: Acquired
-            description: When and where, e.g. "2022, Chelsea Flea".
+          - name: source
+            label: Source
+            description: Where it came from.
             type: string
-          - name: details
-            label: Anything else
-            description: Extra rows just for this one, e.g. Serial number / 12345.
-            type: object
-            list: true
-            fields:
-              - name: label
-                label: Label
-                type: string
-              - name: value
-                label: Value
-                type: string
           - name: body
-            label: Notes
+            label: Fun facts
             type: rich-text
             options:
               format: markdown

@@ -18,6 +18,7 @@ layout: doc.njk
 {{ pic(img, page.inputPath, title + (" — photo " + loop.index if loop.index > 1 else ""), "whole", null, "(min-width: 1200px) 736px, 100vw") }}
 {%- endfor %}
 {%- if content | trim %}
+<h2 class="sect">## {{ inCollection | bodyLabel | lower }}</h2>
 <div class="prose">{{ content | safe }}</div>
 {%- endif %}
 

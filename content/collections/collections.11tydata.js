@@ -18,10 +18,17 @@ const parentCat = (name) => {
 };
 const base = (data) => `projects/${parentCat(folder(data))}/${folder(data)}/`;
 
+// "Canon" + "AE-1" → "Canon AE-1" (unless the name already starts with the brand)
+const fullName = ({ brand, title }) => {
+  const b = String(brand ?? "").trim(), t = String(title ?? "");
+  return b && !t.toLowerCase().startsWith(b.toLowerCase()) ? `${b} ${t}` : t;
+};
+
 export default {
   layout: "item.njk",
   minimal: true,
   eleventyComputed: {
+    title: fullName,
     inCollection: folder,
     permalink: (data) => `/${base(data)}${slug(data)}/`,
     pathbar: (data) => `~/${base(data)}${slug(data)}/`,

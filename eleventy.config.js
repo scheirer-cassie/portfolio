@@ -33,9 +33,12 @@ const byDateDesc = (a, b) => b.date - a.date || b.inputPath.localeCompare(a.inpu
 // in .pages.yml, so adding a field or a whole new collection there is all the site needs.
 const flatten = (entries) => (entries || []).flatMap((e) => (e.type === "group" ? flatten(e.items) : [e]));
 const itemFields = {};
+const bodyLabels = {}; // what each form calls its main text, e.g. "Fun facts"
 for (const e of flatten(yaml.load(fs.readFileSync("./.pages.yml", "utf8")).content)) {
   const m = String(e.path || "").match(/^content\/collections\/([^/]+)\/?$/);
-  if (m) itemFields[m[1]] = (e.fields || []).filter(
+  if (!m) continue;
+  bodyLabels[m[1]] = (e.fields || []).find((f) => f.name === "body")?.label;
+  itemFields[m[1]] = (e.fields || []).filter(
     (f) => f.name !== "title" && f.name !== "body" && !f.hidden && !["image", "object", "rich-text"].includes(f.type)
   );
 }
@@ -142,6 +145,7 @@ export default function (eleventyConfig) {
       ...asList(data.details).map((d) => ({ label: d.label, value: show(d.value) })),
     ].filter((r) => r.label && r.value !== "");
   });
+  eleventyConfig.addFilter("bodyLabel", (folder) => bodyLabels[folder] || "notes");
   eleventyConfig.addFilter("lines", (text) =>
     String(text ?? "").split(/\r?\n/).map((l) => l.trim()).filter(Boolean)
   );

@@ -128,6 +128,9 @@ html:not(.js) .tog .mk::before { content: "[−]"; }
 .prose p { margin: 0 0 1em; line-height: 1.6; }
 .prose p:last-child { margin-bottom: 0; }
 .prose h2, .prose h3 { font-size: var(--fs-body); color: var(--ink-quiet); margin: 1.4em 0 .6em; }
+.prose ul, .prose ol { margin: 0 0 1em; padding-left: 22px; line-height: 1.6; }
+.prose ul { list-style: square; }
+.prose ol { list-style: decimal; }
 .prose img { margin: 1em 0; border: 1px solid #000; }
 .prose blockquote { margin: 0 0 1em; padding: 8px 16px; border-left: 4px solid var(--link); background: #f3f3ff; }
 .prose code { background: #f2f2f2; padding: 0 3px; }
