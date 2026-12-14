@@ -67,9 +67,17 @@ html.is-loading .content { opacity: .6; transition: opacity .15s .1s; }
 /* ---------- nav (pinned while the content scrolls) ---------- */
 .side {
   display: flex; flex-direction: column; gap: 28px;
-  /* Stays in view while the content scrolls. When the open tree is taller than the window,
-     site.js lowers `top` so the nav first scrolls with the page until its bottom shows, then sticks. */
-  position: sticky; top: 48px; align-self: start;
+  align-self: start;
+}
+/* Beside the content, the nav is its own scroll area (no visible scrollbar). It fills the window's
+   height; the padding and matching negative margins keep everything where .wrap's padding puts it. */
+@media (min-width: 901px) {
+  .side {
+    position: sticky; top: 0; max-height: 100vh;
+    overflow-y: auto; overscroll-behavior: contain; scrollbar-width: none;
+    padding: 48px 4px; margin: -48px -4px -64px;
+  }
+  .side::-webkit-scrollbar { display: none; }
 }
 .side > * { flex-shrink: 0; }
 .portrait {
@@ -223,7 +231,6 @@ h1, h2, h3, .name, .path, .hello, .dtitle, .sect, .ptitle, .feedh h2 { font-fami
 /* ---------- responsive ---------- */
 @media (max-width: 900px) {
   .wrap { grid-template-columns: minmax(0, 1fr); gap: 28px; padding: 24px 16px; }
-  .side { position: static; top: auto !important; }
   .side { gap: 18px; border-bottom: var(--rule); padding-bottom: 18px; }
   /* header: photo beside name + tagline, all on one centred row */
   .side { display: grid; grid-template-columns: clamp(96px, 30vw, 140px) minmax(0, 1fr); gap: 18px 16px; align-items: center; }
@@ -267,3 +274,15 @@ h1, h2, h3, .name, .path, .hello, .dtitle, .sect, .ptitle, .feedh h2 { font-fami
 .minimal .prose blockquote { background: none; border-left: 1px solid var(--ink); }
 .minimal .related { border: 0; }
 .minimal .pn { border-top: 1px solid var(--ink); }
+
+/* ---------- collections: objects, text lists, photos ---------- */
+.whole img { height: auto; }
+.whole.ph { aspect-ratio: 4 / 3; }
+.things { list-style: none; margin: 8px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(200px, 45%), 1fr)); gap: 22px 18px; }
+.things li { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.things a { color: var(--ink); text-decoration: none; display: flex; flex-direction: column; gap: 8px; }
+.things a:hover .tname { text-decoration: underline; }
+.tname { font-size: 15.5px; font-weight: 700; line-height: 1.35; }
+.names { margin: 8px 0 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(220px, 100%), 1fr)); gap: 6px 24px; line-height: 1.5; }
+.minimal .idl { grid-template-columns: minmax(100px, max-content) minmax(0, 1fr); }
+.minimal [data-mason] { margin-top: 8px; }

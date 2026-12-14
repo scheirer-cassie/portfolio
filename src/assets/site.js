@@ -50,21 +50,14 @@
     });
     firstLoad = false;
   }
-  // Keep the whole nav reachable: if it's taller than the window, stick it by its bottom edge.
-  var GAP = 48;
-  function fitNav() {
+  // The nav scrolls on its own (site.css). On arrival, make sure the current page's link is in view.
+  function showCurrent() {
     var side = document.querySelector(".side");
-    if (!side) return;
-    var top = Math.min(GAP, window.innerHeight - side.offsetHeight - GAP);
-    side.style.top = top + "px";
+    var here = side && side.querySelector(".leaves a.here");
+    if (!here || !here.offsetParent || side.scrollHeight <= side.clientHeight) return;
+    var s = side.getBoundingClientRect(), h = here.getBoundingClientRect();
+    if (h.top < s.top || h.bottom > s.bottom) side.scrollTop += h.top - s.top - s.height / 2;
   }
-  var navObserver = window.ResizeObserver ? new ResizeObserver(fitNav) : null;
-  function watchNav() {
-    var side = document.querySelector(".side");
-    if (navObserver && side) { navObserver.disconnect(); navObserver.observe(side); }
-    fitNav();
-  }
-  window.addEventListener("resize", fitNav);
 
   function isOpen(folder) {
     var p = folderParts(folder);
@@ -122,18 +115,19 @@
   // ---------- masonry: cards keep their own height, placed left to right ----------
   // The grid has 4px rows; each card spans as many rows as it is tall, so the
   // browser drops the next card into the first column with room (row order kept).
-  var ROW = 4, GAP = 20, masonryObs = null;
-  function masonry(grid) {
+  var ROW = 4, CARD_GAP = 20, masonryObs = null;
+  function masonry() {
     if (masonryObs) { masonryObs.disconnect(); masonryObs = null; }
+    var grid = document.querySelector("[data-mason]"); // project cards, or a collection's photos
     if (!grid || !window.ResizeObserver) return;
     function fit(card) {
       var h = card.getBoundingClientRect().height;
-      if (h) card.style.gridRowEnd = "span " + Math.ceil((h + GAP) / ROW);
+      if (h) card.style.gridRowEnd = "span " + Math.ceil((h + CARD_GAP) / ROW);
     }
     masonryObs = new ResizeObserver(function (entries) {
       entries.forEach(function (e) { fit(e.target); });
     });
-    Array.prototype.forEach.call(grid.querySelectorAll(".readme"), function (c) {
+    Array.prototype.forEach.call(grid.children, function (c) {
       fit(c);
       masonryObs.observe(c);
     });
@@ -143,7 +137,7 @@
   function initIndex() {
     index = null;
     var grid = document.getElementById("cards");
-    masonry(grid);
+    masonry();
     if (!grid) { updateIndexLinks(rememberedSort()); return; }
 
     var select = document.getElementById("kw");
@@ -278,12 +272,14 @@
         var myDesc = document.querySelector('meta[name="description"]');
         if (desc && myDesc) myDesc.setAttribute("content", desc.getAttribute("content"));
 
+        var navScroll = oldSide.scrollTop;
         oldSide.replaceWith(document.importNode(newSide, true));
         oldMain.replaceWith(document.importNode(newMain, true));
         shownPath = location.pathname;
 
         applyNav();
-        watchNav();
+        document.querySelector(".side").scrollTop = navScroll; // the new nav keeps its place
+        showCurrent();
         initIndex();
 
         if (url.hash && document.getElementById(url.hash.slice(1))) {
@@ -330,6 +326,6 @@
   if ("scrollRestoration" in history) history.scrollRestoration = "auto";
 
   applyNav();
-  watchNav();
+  showCurrent();
   initIndex();
 })();
