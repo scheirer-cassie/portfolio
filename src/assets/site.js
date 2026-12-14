@@ -141,7 +141,41 @@
     var view = new URLSearchParams(location.search).get("view") === "table" ? "table" : "cards";
     btns.forEach(function (b) { b.setAttribute("aria-pressed", String(b.getAttribute("data-view") === view)); });
     document.querySelectorAll("[data-pane]").forEach(function (p) { p.hidden = p.getAttribute("data-pane") !== view; });
+    sortTable();
   }
+  // table headings sort it: ?by=<column>, plus &dir=desc for the reverse. Blanks always go last.
+  function colName(btn) { return btn.textContent.trim().toLowerCase().replace(/[^a-z0-9]+/g, "-"); }
+  function sortTable() {
+    var body = document.querySelector(".sheet tbody");
+    if (!body) return;
+    var q = new URLSearchParams(location.search);
+    var desc = q.get("dir") === "desc", col = -1;
+    document.querySelectorAll(".sheet .colsort").forEach(function (b) {
+      var th = b.closest("th"), on = colName(b) === q.get("by");
+      if (on) { col = th.cellIndex; th.setAttribute("aria-sort", desc ? "descending" : "ascending"); }
+      else th.removeAttribute("aria-sort");
+    });
+    var rows = Array.prototype.slice.call(body.rows);
+    rows.forEach(function (r, i) { if (r._at === undefined) r._at = i; }); // the page's own order
+    rows.sort(function (a, b) {
+      if (col < 0) return a._at - b._at;
+      var x = a.cells[col], y = b.cells[col];
+      var xt = x.textContent.trim(), yt = y.textContent.trim();
+      if (!xt || !yt) return (xt ? 0 : 1) - (yt ? 0 : 1) || a._at - b._at;
+      var xk = x.getAttribute("data-key"), yk = y.getAttribute("data-key");
+      if ((xk === null) !== (yk === null)) return xk === null ? 1 : -1; // "gift" goes after the prices
+      var d = xk !== null ? xk - yk : xt.localeCompare(yt, undefined, { numeric: true, sensitivity: "base" });
+      return (desc ? -d : d) || a._at - b._at;
+    });
+    rows.forEach(function (r) { body.appendChild(r); });
+  }
+  document.addEventListener("click", function (e) {
+    var b = e.target.closest(".colsort");
+    if (!b) return;
+    var flip = b.closest("th").getAttribute("aria-sort") === "ascending";
+    history.replaceState(null, "", location.pathname + "?view=table&by=" + colName(b) + (flip ? "&dir=desc" : ""));
+    sortTable();
+  });
   document.addEventListener("click", function (e) {
     var b = e.target.closest("[data-view]");
     if (!b || b.getAttribute("aria-pressed") === "true") return;

@@ -60,12 +60,12 @@ layout: doc.njk
 </ul>
 <div class="sheet broad" data-pane="table" role="region" aria-label="{{ title }} table" tabindex="0" hidden>
 <table>
-<thead><tr><th scope="col">Name</th>{% if table.photos %}<th scope="col">Photo</th>{% endif %}{% for c in table.columns %}<th scope="col">{{ c }}</th>{% endfor %}{% if table.text %}<th scope="col">{{ slug | bodyLabel }}</th>{% endif %}</tr></thead>
+<thead><tr><th scope="col"><button type="button" class="colsort">Name</button></th>{% if table.photos %}<th scope="col">Photo</th>{% endif %}{% for c in table.columns %}<th scope="col"><button type="button" class="colsort">{{ c }}</button></th>{% endfor %}{% if table.text %}<th scope="col"><button type="button" class="colsort">{{ slug | bodyLabel }}</button></th>{% endif %}</tr></thead>
 <tbody>
 {%- for r in table.rows %}
 <tr><th scope="row"><a href="{{ r.item.url }}">{{ r.name }}</a></th>
 {%- if table.photos %}<td class="tpic">{% if r.item.data.images | aslist | length %}{{ pic(r.item.data.images | aslist | first, r.item.inputPath, "", "sq", "#e4e4e4", "56px") }}{% endif %}</td>{% endif %}
-{%- for c in r.cells %}<td>{{ c }}</td>{% endfor %}
+{%- for c in r.cells %}<td{% if c.key !== "" %} data-key="{{ c.key }}"{% endif %}>{{ c.text }}</td>{% endfor %}
 {%- if table.text %}<td class="ttext">{{ r.item.content | striptags(true) | safe }}</td>{% endif %}</tr>
 {%- endfor %}
 </tbody>

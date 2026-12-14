@@ -301,3 +301,7 @@ h1, h2, h3, .name, .path, .hello, .dtitle, .sect, .ptitle, .feedh h2 { font-fami
 .sheet tbody tr:hover > * { background: #e6e6e6; }
 .sheet .tpic .sq { width: 56px; }
 .sheet .ttext { white-space: normal; min-width: 520px; }
+.colsort { font-weight: 700; text-transform: lowercase; }
+.colsort:hover { color: var(--link-hover); text-decoration: underline; }
+.sheet [aria-sort="ascending"] .colsort::after { content: "\00a0↑"; }
+.sheet [aria-sort="descending"] .colsort::after { content: "\00a0↓"; }

@@ -145,6 +145,12 @@ export default function (eleventyConfig) {
       ...asList(data.details).map((d) => ({ label: d.label, value: show(d.value) })),
     ].filter((r) => r.label && r.value !== "");
   });
+  // years and prices sort as numbers ("c. 1955" → 1955, "$1,582" → 1582); anything else as text
+  const sortKey = (f, text) => {
+    if (f.name === "year") return yearOf(text) || "";
+    const money = text.match(/^[$€£]\s*([\d,]+(?:\.\d+)?)/);
+    return money ? Number(money[1].replace(/,/g, "")) : "";
+  };
   // table view of a collection: one column per form field that at least one item fills in
   eleventyConfig.addFilter("itemTable", (items, folder) => {
     const fields = (itemFields[folder] || []).filter((f) => items.some((i) => show(i.data[f.name]) !== ""));
@@ -158,7 +164,7 @@ export default function (eleventyConfig) {
         const lead = String(brand ?? "").trim() + " ";
         // the brand has its own column, so leave it off the name here
         const name = brandShown && lead !== " " && title.startsWith(lead) ? title.slice(lead.length) : title;
-        return { item: i, name, cells: fields.map((f) => show(i.data[f.name])) };
+        return { item: i, name, cells: fields.map((f) => ({ text: show(i.data[f.name]), key: sortKey(f, show(i.data[f.name])) })) };
       }),
     };
   });
