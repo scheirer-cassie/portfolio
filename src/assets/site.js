@@ -134,8 +134,24 @@
     grid.classList.add("is-masonry");
   }
 
+  // ---------- collections: cards or table (?view=table) ----------
+  function showView() {
+    var btns = document.querySelectorAll("[data-view]");
+    if (!btns.length) return;
+    var view = new URLSearchParams(location.search).get("view") === "table" ? "table" : "cards";
+    btns.forEach(function (b) { b.setAttribute("aria-pressed", String(b.getAttribute("data-view") === view)); });
+    document.querySelectorAll("[data-pane]").forEach(function (p) { p.hidden = p.getAttribute("data-pane") !== view; });
+  }
+  document.addEventListener("click", function (e) {
+    var b = e.target.closest("[data-view]");
+    if (!b || b.getAttribute("aria-pressed") === "true") return;
+    history.pushState(null, "", location.pathname + (b.getAttribute("data-view") === "table" ? "?view=table" : ""));
+    showView();
+  });
+
   function initIndex() {
     index = null;
+    showView();
     var grid = document.getElementById("cards");
     masonry();
     if (!grid) { updateIndexLinks(rememberedSort()); return; }
@@ -317,6 +333,7 @@
 
   window.addEventListener("popstate", function () {
     if (location.pathname === shownPath) {
+      showView();
       if (index) index.render(); // only the filters in the query changed
       return;
     }

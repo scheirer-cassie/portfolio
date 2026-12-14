@@ -134,6 +134,13 @@ content:
         options:
           media: images
           multiple: true
+      - name: per_row
+        label: "Collection: items per row"
+        description: How many cards or photos sit side by side, from 1 to 6. Narrow screens show fewer. Leave empty for the usual layout.
+        type: number
+        options:
+          min: 1
+          max: 6
       - name: outputs
         label: Outputs
         description: Papers, exhibitions, talks, press. Leave empty to hide this section.

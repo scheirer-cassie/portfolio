@@ -29,6 +29,7 @@ layout: doc.njk
 {%- set things = collections.items | inFolder(slug) %}
 {%- set entries = list_text | lines %}
 {%- set shots = photos | aslist %}
+{%- set cols = per_row | perRow %}
 {%- if hero or not (things.length or entries.length or shots.length) %}{# no empty box above a full collection #}
 {{ pic(hero, page.inputPath, hero_alt or title, "hero", tint, "(min-width: 1200px) 840px, 100vw", "hero image") }}
 {%- endif %}
@@ -47,11 +48,29 @@ layout: doc.njk
 {#- collection contents: any of these shows up once it has something in it -#}
 {%- if things.length %}
 <h2 class="sect">## {{ title | lower }} ({{ things.length }})</h2>
-<ul class="things">
+{%- set table = things | itemTable(slug) %}
+<div class="controls js-only" role="group" aria-label="View">
+<div class="sorts"><span class="lbl">view:</span>
+<button type="button" class="sortb" data-view="cards" aria-pressed="true">cards</button><span class="sep" aria-hidden="true"> | </span><button type="button" class="sortb" data-view="table" aria-pressed="false">table</button></div>
+</div>
+<ul class="things{% if cols > 3 %} broad{% endif %}" data-pane="cards"{% if cols %} style="--n:{{ cols }}"{% endif %}>
 {%- for i in things %}
-<li><a href="{{ i.url }}">{{ pic(i.data.images | aslist | first, i.inputPath, i.data.title, "sq", "#e4e4e4", "(min-width: 900px) 240px, 50vw") }}<span class="tname">{{ i.data.title }}</span></a>{% if i.data.year %}<span class="meta">{{ i.data.year }}</span>{% endif %}</li>
+<li><a href="{{ i.url }}">{{ pic(i.data.images | aslist | first, i.inputPath, i.data.title, "sq", "#e4e4e4", "(min-width: 900px) " + (900 / (cols or 3)) | round + "px, 50vw") }}<span class="tname">{{ i.data.title }}</span></a>{% if i.data.year %}<span class="meta">{{ i.data.year }}</span>{% endif %}</li>
 {%- endfor %}
 </ul>
+<div class="sheet broad" data-pane="table" role="region" aria-label="{{ title }} table" tabindex="0" hidden>
+<table>
+<thead><tr><th scope="col">Name</th>{% if table.photos %}<th scope="col">Photo</th>{% endif %}{% for c in table.columns %}<th scope="col">{{ c }}</th>{% endfor %}{% if table.text %}<th scope="col">{{ slug | bodyLabel }}</th>{% endif %}</tr></thead>
+<tbody>
+{%- for r in table.rows %}
+<tr><th scope="row"><a href="{{ r.item.url }}">{{ r.name }}</a></th>
+{%- if table.photos %}<td class="tpic">{% if r.item.data.images | aslist | length %}{{ pic(r.item.data.images | aslist | first, r.item.inputPath, "", "sq", "#e4e4e4", "56px") }}{% endif %}</td>{% endif %}
+{%- for c in r.cells %}<td>{{ c }}</td>{% endfor %}
+{%- if table.text %}<td class="ttext">{{ r.item.content | striptags(true) | safe }}</td>{% endif %}</tr>
+{%- endfor %}
+</tbody>
+</table>
+</div>
 {%- endif %}
 
 {%- if entries.length %}
@@ -65,7 +84,7 @@ layout: doc.njk
 
 {%- if shots.length %}
 <h2 class="sect">## photos ({{ shots.length }})</h2>
-<div class="mason" data-mason>
+<div class="mason{% if cols > 3 %} broad{% endif %}" data-mason{% if cols %} style="--n:{{ cols }}"{% endif %}>
 {%- for img in shots %}
 {%- set full = img | imgSrc(page.inputPath) %}
 <a class="imglink" href="{{ full or page.url }}">{{ pic(img, page.inputPath, title + " — photo " + loop.index, "whole", "#e4e4e4", "(min-width: 900px) 360px, 100vw") }}</a>

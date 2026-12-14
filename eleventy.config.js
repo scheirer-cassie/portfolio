@@ -136,14 +136,36 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("inFolder", (items, folder) =>
     (items || []).filter((i) => i.data.inCollection === folder)
   );
+  const show = (v) => (v === true ? "yes" : v === false ? "no" : asList(v).join(", "));
   // label/value rows for an item page: the form's fields, then the free-form "details" list
   eleventyConfig.addFilter("itemRows", function (folder) {
     const data = this.ctx;
-    const show = (v) => (v === true ? "yes" : v === false ? "no" : asList(v).join(", "));
     return [
       ...(itemFields[folder] || []).map((f) => ({ label: f.label || f.name, value: show(data[f.name]) })),
       ...asList(data.details).map((d) => ({ label: d.label, value: show(d.value) })),
     ].filter((r) => r.label && r.value !== "");
+  });
+  // table view of a collection: one column per form field that at least one item fills in
+  eleventyConfig.addFilter("itemTable", (items, folder) => {
+    const fields = (itemFields[folder] || []).filter((f) => items.some((i) => show(i.data[f.name]) !== ""));
+    const brandShown = fields.some((f) => f.name === "brand");
+    return {
+      columns: fields.map((f) => f.label || f.name),
+      photos: items.some((i) => asList(i.data.images).length),
+      text: items.some((i) => String(i.content || "").trim()),
+      rows: items.map((i) => {
+        const { title, brand } = i.data;
+        const lead = String(brand ?? "").trim() + " ";
+        // the brand has its own column, so leave it off the name here
+        const name = brandShown && lead !== " " && title.startsWith(lead) ? title.slice(lead.length) : title;
+        return { item: i, name, cells: fields.map((f) => show(i.data[f.name])) };
+      }),
+    };
+  });
+  // "items per row" from the CMS: a whole number from 1 to 6, or nothing
+  eleventyConfig.addFilter("perRow", (v) => {
+    const n = Math.round(Number(v));
+    return n >= 1 ? Math.min(n, 6) : "";
   });
   eleventyConfig.addFilter("bodyLabel", (folder) => bodyLabels[folder] || "notes");
   eleventyConfig.addFilter("lines", (text) =>

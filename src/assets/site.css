@@ -260,8 +260,10 @@ h1, h2, h3, .name, .path, .hello, .dtitle, .sect, .ptitle, .feedh h2 { font-fami
 /* ---------- minimal project page (same look as the coming-soon page) ---------- */
 .doc.minimal {
   background: none; border: 0; padding: 0;
-  max-width: 46rem; gap: 22px;
+  gap: 22px;
 }
+.doc.minimal > * { max-width: 46rem; }
+.doc.minimal > .broad { max-width: none; } /* tables and 4+ per row use the whole content column */
 .minimal .mhead { border-bottom: 1px solid var(--ink); padding-bottom: 10px; }
 .minimal .dtitle { font-size: var(--fs-path); line-height: 1.2; }
 .minimal .mfoot { margin-top: 8px; }
@@ -273,7 +275,6 @@ h1, h2, h3, .name, .path, .hello, .dtitle, .sect, .ptitle, .feedh h2 { font-fami
 .minimal .rdl dt { font-weight: 700; color: var(--ink); text-transform: lowercase; }
 .minimal .sect { margin: 14px 0 -8px; font-size: var(--fs-body); color: var(--ink); }
 .minimal .rq { background: none; border-left: 1px solid var(--ink); padding: 2px 0 2px 16px; font-style: italic; }
-.minimal .prose { max-width: none; }
 .minimal .prose blockquote { background: none; border-left: 1px solid var(--ink); }
 .minimal .related { border: 0; }
 .minimal .pn { border-top: 1px solid var(--ink); }
@@ -281,7 +282,7 @@ h1, h2, h3, .name, .path, .hello, .dtitle, .sect, .ptitle, .feedh h2 { font-fami
 /* ---------- collections: objects, text lists, photos ---------- */
 .whole img { height: auto; }
 .whole.ph { aspect-ratio: 4 / 3; }
-.things { list-style: none; margin: 8px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(200px, 45%), 1fr)); gap: 22px 18px; }
+.things { list-style: none; margin: 8px 0 0; padding: 0; display: grid; --n: 3; grid-template-columns: repeat(auto-fill, minmax(max(120px, (100% - (var(--n) - 1) * 18px) / var(--n) - .1px), 1fr)); gap: 22px 18px; }
 .things li { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
 .things a { color: var(--ink); text-decoration: none; display: flex; flex-direction: column; gap: 8px; }
 .things a:hover .tname { text-decoration: underline; }
@@ -289,3 +290,14 @@ h1, h2, h3, .name, .path, .hello, .dtitle, .sect, .ptitle, .feedh h2 { font-fami
 .names { margin: 8px 0 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(220px, 100%), 1fr)); gap: 6px 24px; line-height: 1.5; }
 .minimal .idl { grid-template-columns: minmax(100px, max-content) minmax(0, 1fr); }
 .minimal [data-mason] { margin-top: 8px; }
+/* "items per row" from the CMS (--n); fewer fit when the window is narrow */
+.mason[style] { grid-template-columns: repeat(auto-fill, minmax(max(140px, (100% - (var(--n) - 1) * 20px) / var(--n) - .1px), 1fr)); }
+/* table view: scrolls sideways inside itself, with the name column pinned */
+.sheet { overflow-x: auto; margin-top: 8px; }
+.sheet table { border-collapse: separate; border-spacing: 0; min-width: 100%; font-size: var(--fs-meta); line-height: 1.45; }
+.sheet th, .sheet td { text-align: left; vertical-align: top; padding: 7px 14px; border-bottom: 1px solid #bbb; white-space: nowrap; }
+.sheet thead th { border-bottom-color: var(--ink); text-transform: lowercase; white-space: normal; vertical-align: bottom; }
+.sheet th:first-child { position: sticky; left: 0; z-index: 1; background: var(--bg); padding-left: 0; white-space: normal; min-width: 170px; }
+.sheet tbody tr:hover > * { background: #e6e6e6; }
+.sheet .tpic .sq { width: 56px; }
+.sheet .ttext { white-space: normal; min-width: 520px; }
