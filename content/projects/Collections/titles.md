@@ -1,5 +1,5 @@
 ---
-title: Phrases
+title: The Loop Itself
 listed: true
 categories:
   - collections
