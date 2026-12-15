@@ -12,4 +12,5 @@ medium:
 interactive: true
 context: Tangible Electronics for Teaching and Learning, Fall 2024
 collaborators: Ana Shuleva, Minh Nguyen
+hero: /src/images/img-7732-1.jpg
 ---
