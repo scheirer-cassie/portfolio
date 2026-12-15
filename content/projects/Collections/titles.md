@@ -1,11 +1,13 @@
 ---
-title: Titles
+title: Phrases
 listed: true
 categories:
   - collections
 start: 2018
 years: ongoing
-summary: A list of good titles for things.
+summary: >-
+  A list of good phrases found in the wild. To be used for other purposes, e.g.
+  project titles or prompts.
 themes:
   - ritual & collecting
 interactive: false
@@ -130,7 +132,7 @@ list_text: |-
   Slinging the cream
   Every seventh wave
   My host human’s head
-  -- Artificial horizons --
+  -- Artificial horizons @ --
   Asleep in the shower with a banana
   Terminally normal
   Rotting from the bottom up
@@ -282,7 +284,7 @@ list_text: |-
   Dumpster vortex (Julie)
   Billy bob thornton, why are you blonde? (Julie) 💯
   Back in the bucket (mom)
-  The loop itself (me) 💯
+  -- The loop itself (me) 💯 @titles --
   He spins his web across me (me) 💯
   Ill gotten balls (Marius)
   Rager in the cornfields (Annabelle’s friend)
