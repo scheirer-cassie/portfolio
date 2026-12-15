@@ -106,7 +106,7 @@ list_text: |-
   Inaccessible space
   Generically jesus
   Font salad 💯
-  -- Performance of little windows --
+  -- Performance of little windows -- @performance-of-little-windows
   Hardly hurt
   Exactitude
   There’s always a time and place for pink
@@ -115,7 +115,7 @@ list_text: |-
   Boy between vehicles
   Tangible lines
   Flavorful fusion
-  -- O to weep at a creperie sans masque --
+  -- O to weep at a creperie sans masque -- @o-to-weep-in-a-creperie-sans-masque
   Scrappy and ruthless 💯
   Perfectly whelmed 💯
   Guests in my mind

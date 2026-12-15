@@ -83,6 +83,8 @@ export default function (eleventyConfig) {
     api.getFilteredByGlob("content/projects/**/*.md") // any folder depth; folders are just for tidying
       .filter((p) => p.data.listed !== false);
   eleventyConfig.addCollection("projects", (api) => projects(api).sort(byNewest));
+  // every project page, listed or not (for @file-name links in text lists)
+  eleventyConfig.addCollection("allProjects", (api) => api.getFilteredByGlob("content/projects/**/*.md"));
   // nav order: grouped by first category (in site.json order), newest first inside each
   eleventyConfig.addCollection("projectsNav", (api) =>
     projects(api).sort((a, b) => catIndex(a) - catIndex(b) || byNewest(a, b))
@@ -181,15 +183,25 @@ export default function (eleventyConfig) {
   const esc = (t) => String(t).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
   const struck = (t) => esc(t).replace(/--\s*(.+?)\s*--/g, "<s>$1</s>");
   // a text list split at lines starting with "#": [{ heading, entries }]; headings don't count as entries
-  eleventyConfig.addFilter("listGroups", (lines) => {
+  eleventyConfig.addFilter("listGroups", function (lines, projects) {
     const groups = [{ heading: "", entries: [] }];
-    for (const l of lines) {
+    for (let l of lines) {
       if (l.startsWith("#")) groups.push({ heading: l.replace(/^#+\s*/, ""), entries: [] });
       else {
+        // "@file-name" anywhere in the line links the entry to that project (the tag itself isn't shown)
+        let url = "";
+        l = l.replace(/(^|\s)@([\w\/-]+)/, (_, sp, ref) => {
+          const slug = ref.split("/").filter(Boolean).pop();
+          const p = (projects || []).find((x) => x.data.slug === slug);
+          if (p) url = p.url;
+          else console.warn(`[text list] no project called "${slug}" (from @${ref} in ${this.page?.inputPath})`);
+          return sp;
+        }).replace(/\s{2,}/g, " ").trim();
         // "Top rack (Phoebe) 💯" → name "Top rack 💯", source "Phoebe": a closing (…) is where it came from
         const m = l.match(/^(.*\S)\s*\(([^()]+)\)\s*(\p{Extended_Pictographic}*)\s*$/u);
         const e = m ? { name: m[1] + (m[3] ? " " + m[3] : ""), source: m[2] } : { name: l };
-        groups.at(-1).entries.push({ name: struck(e.name), source: e.source && struck(e.source) });
+        const name = struck(e.name);
+        groups.at(-1).entries.push({ name: url ? `<a href="${url}">${name}</a>` : name, source: e.source && struck(e.source) });
       }
     }
     return groups.filter((g) => g.heading || g.entries.length);

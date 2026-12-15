@@ -73,7 +73,7 @@ layout: doc.njk
 </div>
 {%- endif %}
 
-{%- set groups = entries | listGroups %}
+{%- set groups = entries | listGroups(collections.allProjects) %}
 {%- if groups.length %}
 <h2 class="sect">## {{ title | lower }} ({{ entries | listCount }})</h2>
 {%- for g in groups %}
