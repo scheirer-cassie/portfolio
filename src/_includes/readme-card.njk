@@ -2,7 +2,7 @@
 <article class="readme" data-start="{{ p.data.start }}"{% if p.data | isOngoing %} data-ongoing{% endif %} data-title="{{ p.data.title | lower }}" data-theme="{% for k in p.data.themes | aslist %}|{{ k | mediaslug }}{% endfor %}|"{% if p.data.interactive %} data-interactive{% endif %} data-medium="{% for m in p.data.medium | aslist %}|{{ m | mediaslug }}{% endfor %}|">
 <header class="chead">
 <h2 class="ctitle"><a href="{{ p.url }}">{{ p.data.title }}</a></h2>
-<p class="cyears">{{ p.data | years }}</p>
+<p class="cmeta"><span class="ctype">{% for c in p.data.categories | aslist %}<a href="/projects/{{ c }}/" data-idx>{{ c }}</a>{% if not loop.last %} / {% endif %}{% endfor %}</span><span class="sr">, </span><span class="cyears">{{ p.data | years }}</span></p>
 </header>
 <a class="imglink" href="{{ p.url }}" tabindex="-1" aria-hidden="true">{{ pic(p.data.hero, p.inputPath, p.data.hero_alt or p.data.title, "rimg", p.data.tint, "(min-width: 900px) 400px, 100vw") }}</a>
 <p class="ctext">{{ p.data.research_question or p.data.summary }}</p>

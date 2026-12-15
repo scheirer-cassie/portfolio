@@ -197,6 +197,8 @@ export default function (eleventyConfig) {
           else console.warn(`[text list] no project called "${slug}" (from @${ref} in ${this.page?.inputPath})`);
           return sp;
         }).replace(/\s{2,}/g, " ").trim();
+        // "-- Old name (Julie) 💯 --" means the same as "-- Old name -- (Julie) 💯": the source isn't crossed out
+        l = l.replace(/--\s*(.*\S)\s*(\([^()]+\))\s*(\p{Extended_Pictographic}*)\s*--\s*$/u, "-- $1 -- $2 $3").trim();
         // "Top rack (Phoebe) 💯" → name "Top rack 💯", source "Phoebe": a closing (…) is where it came from
         const m = l.match(/^(.*\S)\s*\(([^()]+)\)\s*(\p{Extended_Pictographic}*)\s*$/u);
         const e = m ? { name: m[1] + (m[3] ? " " + m[3] : ""), source: m[2] } : { name: l };

@@ -308,3 +308,8 @@ h1, h2, h3, .name, .path, .hello, .dtitle, .sect, .ptitle, .feedh h2 { font-fami
 .lhead { margin: 18px 0 -10px; font-size: 15.5px; border-bottom: 1px solid #bbb; padding-bottom: 4px; }
 .lhead .meta { font-weight: 400; }
 .names .lsrc { display: block; font-size: 13px; color: #666; line-height: 1.35; }
+/* card meta line: type on the left, years (italic) on the right */
+.cmeta { margin: 0; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 2px 12px; font-size: var(--fs-meta); color: var(--ink-quiet); }
+.cmeta .cyears { margin-left: auto; color: #666; }
+.ctype a { color: var(--ink-quiet); }
+.ctype a:hover { color: var(--link-hover); }
