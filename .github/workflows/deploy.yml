@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write # lets the build save photos it has removed location data from
   pages: write
   id-token: write
 
@@ -19,11 +19,29 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main # build the latest main, so a cleaned photo can be pushed on top of it
       - uses: actions/setup-node@v4
         with:
           node-version: 22
           cache: npm
       - run: npm ci
+      # Photos from phones carry the GPS position they were taken at. Remove it before anything is
+      # published, and save the cleaned files back so the copies in the repository are clean too.
+      # (A push made by this workflow doesn't start another deploy, so this can't loop.)
+      - name: Remove location data from photos
+        run: |
+          node scripts/strip-location.mjs
+          if [ -n "$(git status --porcelain src/images)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add src/images
+            git commit -m "Remove location data from uploaded photos"
+            for try in 1 2 3; do
+              git pull --rebase origin main && git push origin HEAD:main && break
+              sleep 5
+            done
+          fi
       # Served from a custom domain (src/static/CNAME) or a <user>.github.io repo → no prefix.
       # Otherwise the site lives at <user>.github.io/<repo>/ and every link needs that prefix.
       - name: Work out the URL prefix
