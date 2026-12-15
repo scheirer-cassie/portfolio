@@ -5,7 +5,7 @@ categories:
   - collections
 start: 2018
 years: ongoing
-summary: A collection of good titles for things.
+summary: A list of good titles for things.
 themes:
   - ritual & collecting
 interactive: false
