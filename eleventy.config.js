@@ -182,7 +182,11 @@ export default function (eleventyConfig) {
     const groups = [{ heading: "", entries: [] }];
     for (const l of lines) {
       if (l.startsWith("#")) groups.push({ heading: l.replace(/^#+\s*/, ""), entries: [] });
-      else groups.at(-1).entries.push(l);
+      else {
+        // "Top rack (Phoebe) 💯" → name "Top rack 💯", source "Phoebe": a closing (…) is where it came from
+        const m = l.match(/^(.*\S)\s*\(([^()]+)\)\s*(\p{Extended_Pictographic}*)\s*$/u);
+        groups.at(-1).entries.push(m ? { name: m[1] + (m[3] ? " " + m[3] : ""), source: m[2] } : { name: l });
+      }
     }
     return groups.filter((g) => g.heading || g.entries.length);
   });

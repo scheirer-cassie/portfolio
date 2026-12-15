@@ -17,7 +17,7 @@ list_text: |-
   Sweaty toes
   Wet bread
   West Nodes
-  Superglue ✨
+  Superglue 💯
   Ultramarine
   Needle
   Poster thieves
@@ -29,7 +29,7 @@ list_text: |-
   Subtle satan
   Slidecentric
   Meta energy
-  Spacewater ✨
+  Spacewater 💯
   Drunken gerbil
   Sniff
   Bad parking
@@ -45,16 +45,16 @@ list_text: |-
   Applejacket
   Naked nugs
   SNUUSS
-  Normal fluorescence ✨
+  Normal fluorescence 💯
   Rocket feet
-  Toastface✨
+  Toastface💯
   Turtle guts
   Wild yinzers
   The golfing ghosts
-  Rubberduction ✨
+  Rubberduction 💯
   Exploding rats
   Orinj
-  Noncommittal✨
+  Noncommittal💯
   Static warbles
   K-tran
   Green doubt
@@ -65,14 +65,14 @@ list_text: |-
   Smushed legs
   Paul polyester
   Vortex of the womb
-  Dipspit✨
+  Dipspit💯
   Hot wet grass
   Velvet soup
-  Naughty laundry ✨
+  Naughty laundry 💯
   Hot oranges
   Numb thumb
   Spherepuncture
-  Slugbottom✨
+  Slugbottom💯
   Obsessive compulsive lettuce
   Exotic binders
   Jungular
@@ -87,7 +87,7 @@ list_text: |-
   Bloody gum
   Dirty primaries
   Pigeon trash
-  Boot box✨
+  Boot box💯
   Scisor
   Kabclit
   Pixelshift
@@ -96,7 +96,7 @@ list_text: |-
   Toxic lips
   Scooter fairies
   Raptor attack
-  All trash no gum - ATNG✨
+  All trash no gum - ATNG💯
   Bill and the basement
   Face patrol
   The denim doctors
@@ -112,7 +112,7 @@ list_text: |-
   Rough exterior
   The lone pomegranate
   Gross toast
-  Sleeve action✨
+  Sleeve action💯
   Even less alive
   Hot ears
   Wave box
@@ -131,8 +131,8 @@ list_text: |-
   Dead wolf spider
   Flesh genie
   Dirt by association
-  Nosefat ✨
-  Haptic trash✨
+  Nosefat 💯
+  Haptic trash💯
   Kink cake
   One true Irish man (O’Tim)
   Tape mind
@@ -140,16 +140,16 @@ list_text: |-
   Us thugs
   Grape gate
   Glum
-  Killspice ✨
+  Killspice 💯
   Gator envy
   Ground chip
   Asymmetrical rectum - asymmectrum
-  Bundle summary✨
+  Bundle summary💯
   Dirt angels
   Wine crime
   Push content
   Handsome ants
-  The Vertebrae girls✨
+  The Vertebrae girls💯
   Royal chaos
   Dramatic pause
   Mary’s magnet
@@ -170,7 +170,7 @@ list_text: |-
   Mango walk
   Nut gravel
   Crispy liquid
-  The Dad gadgets✨
+  The Dad gadgets💯
   Front cheese
   Solid sixty
   The skin detectives
@@ -181,7 +181,7 @@ list_text: |-
   Whiskey tango foxtrot
   Ghost potential
   Lace shapes
-  The ladybodies ✨
+  The ladybodies 💯
   The lane planes
   The Goop girls
   Loose milkshake
@@ -190,8 +190,8 @@ list_text: |-
   Small table
   The belle boys
   The lone socks
-  The hobby robbers✨
-  Karpit ✨
+  The hobby robbers💯
+  Karpit 💯
   Tricky zipper
   BRNT
   Salty boba
@@ -201,156 +201,156 @@ list_text: |-
   Severed sleeves
 
   # 2024
-  1. Severe honey
-  2. Mr. Rhythmia
-  3. Apple scraps
-  4. Fair queue of nannies
-  5. Beavertude
-  6. Apple bucket
-  7. The grungey doves
-  8. Bird bones
-  9. Bionic chicken wings
-  10. Dad cake✨
-  11. Bag of blades✨
-  12. Banter banter✨
-  13. Liminal creatures ✨
-  14. Retro metro mudslide ✨
-  15. The Kitties and the cross
-  16. Wrapper caps
-  17. Simon slurps
-  18. Medieval strobe
-  19. Bad for epilepsy ✨
-  20. Flash warning
-  21. Spoon assault
-  22. Pinball wizards
-  23. The beat scholars✨
-  24. Fresh spoons
-  25. Curb
-  26. Batcrack✨
-  27. The Pad wrappers
-  28. Mustard custard
-  29. 8 dollar bananas
-  30. The bracketeers
-  31. EyeWise
-  32. Sorry avatar
-  33. Sponge factory
-  34. Odd size baggage
-  35. The slow sippers
+  Severe honey
+  Mr. Rhythmia
+  Apple scraps
+  Fair queue of nannies
+  Beavertude
+  Apple bucket
+  The grungey doves
+  Bird bones
+  Bionic chicken wings
+  Dad cake💯
+  Bag of blades💯
+  Banter banter💯
+  Liminal creatures 💯
+  Retro metro mudslide 💯
+  The Kitties and the cross
+  Wrapper caps
+  Simon slurps
+  Medieval strobe
+  Bad for epilepsy 💯
+  Flash warning
+  Spoon assault
+  Pinball wizards
+  The beat scholars💯
+  Fresh spoons
+  Curb
+  Batcrack💯
+  The Pad wrappers
+  Mustard custard
+  8 dollar bananas
+  The bracketeers
+  EyeWise
+  Sorry avatar
+  Sponge factory
+  Odd size baggage
+  The slow sippers
 
   # 2025
-  1. Fruit for fruit
-  2. Baby gauges
-  3. The Hidden grapes
-  4. Neutral jello
-  5. Standpipe control room - nyc subway ✨
-  6. The Faggy pistachios - phoebe
-  7. Top rack - phoebe✨
-  8. Fuzzy slug - phoebe
-  9. The lunites- kyle
-  10. Marriage already - rowan
-  11. Crustacean tube - klare
-  12. The bird puppies - random insta caption
-  13. The nooks and crannies - me
-  14. Rug fuzz - me ✨
-  15. Bang envy - Annabelle ✨
-  16. Mister doctor - me
-  17. The bean scene - grant
-  18. Tom Hardy and the bicycles - rowan
-  19. Kiss medicine - grant
-  20. Hercules pelican - Isabella ✨
-  21. Light grip - me ✨
-  22. Beak - me
-  23. Dirty lunch hands - Elizabeth
-  24. Unintentionally accidentally- audry
-  25. Cold stone fruit - me
-  26. Naked brain - julie/me ✨
-  27. Overpeppered - Marius
-  28. Unsolicited knife advice - Marius ✨
-  29. Labor - Julie
-  30. Pocket slurpers - ethan from pgh
-  31. The Dusty straps - phoebe
-  32. Hot metal bridge - me
-  33. Extreme leather event - NPR lady (misheard) ✨
-  34. Mobile home - Julie
-  35. The last pickle - Julie/lex
-  36. Cigarette ziggurat - Ben ✨
-  37. Memorable factor - Midwest football guy’s name
-  38. Lane paint - me
-  39. Muddy puddle - naeema
-  40. Blood bone demon den - lex ✨
-  41. Bipolar maintenance - Julie
-  42. Controlled combustion- random guy’s sweatshirt
-  43. Back addict - me
-  44. Wet sniff - hepburn transcription notation
-  45. Twig in the nose - me
-  46. The Gooner girls - julie ✨
-  47. Taste Buds - sign in bushwick
-  48. The Body jockeys - Marius ✨
-  49. The Tender mascs - me
-  50. Rural boot culture - Ben
-  51. Sirloin prison - Ben’s friend Emmett
-  52. Unplungeable - me
-  53. Affective perspective - me
-  54. Really angry laundry (RAL) - Julie ✨
-  55. Crazy for flesh - podcast about the fly
-  56. Gay elevator - Julie
-  57. Exacerbator - me
-  58. Choreomania - me
+  Fruit for fruit
+  Baby gauges
+  The Hidden grapes
+  Neutral jello
+  Standpipe control room (NYC subway) 💯
+  The Faggy pistachios (Phoebe)
+  Top rack (Phoebe) 💯
+  Fuzzy slug (Phoebe)
+  The lunites (Kyle)
+  Marriage already (Rowan)
+  Crustacean tube (Klare)
+  The bird puppies (random insta caption)
+  The nooks and crannies (me)
+  Rug fuzz (me) 💯
+  Bang envy (Annabelle) 💯
+  Mister doctor (me)
+  The bean scene (Grant)
+  Tom Hardy and the bicycles (Rowan)
+  Kiss medicine (Grant)
+  Hercules pelican (Isabella) 💯
+  Light grip (me) 💯
+  Beak (me)
+  Dirty lunch hands (Elizabeth)
+  Unintentionally accidentally (Audry)
+  Cold stone fruit (me)
+  Naked brain (Julie/me) 💯
+  Overpeppered (Marius)
+  Unsolicited knife advice (Marius) 💯
+  Labor (Julie)
+  Pocket slurpers (Ethan from pgh)
+  The Dusty straps (Phoebe)
+  Hot metal bridge (me)
+  Extreme leather event (NPR lady, misheard) 💯
+  Mobile home (Julie)
+  The last pickle (Julie/Lex)
+  Cigarette ziggurat (Ben) 💯
+  Memorable factor (Midwest football guy’s name)
+  Lane paint (me)
+  Muddy puddle (Naeema)
+  Blood bone demon den (Lex) 💯
+  Bipolar maintenance (Julie)
+  Controlled combustion (random guy’s sweatshirt)
+  Back addict (me)
+  Wet sniff (Hepburn transcription notation)
+  Twig in the nose (me)
+  The Gooner girls (Julie) 💯
+  Taste Buds (sign in Bushwick)
+  The Body jockeys (Marius) 💯
+  The Tender mascs (me)
+  Rural boot culture (Ben)
+  Sirloin prison (Ben’s friend Emmett)
+  Unplungeable (me)
+  Affective perspective (me)
+  Really angry laundry (RAL) (Julie) 💯
+  Crazy for flesh (podcast about the fly)
+  Gay elevator (Julie)
+  Exacerbator (me)
+  Choreomania (me)
 
   # 2026
-  1. Skeeter puppy - flora/Julie ✨
-  2. Lil ducky - me
-  3. Meat hands - kayleigh
-  4. Idiot fetish - julie ✨
-  5. Bad tap - me
-  6. Birdy her - me✨
-  7. Stuffed nubbins - Caroline
-  8. Bed jug - Phoebe/omar
-  9. Sticky dead sheep - lauren
-  10. Panty blitz - Katherine Heigl✨
-  11. Woke toaster - Julie/omar/me
-  12. Cooties - me
-  13. Lavender quintet - me/marius/redha
-  14. Baby Dior - Lauren/me✨
-  15. Aux cord - immaterial!
-  16. Http (pronounced h-titty-p) - Marius/me✨
-  17. Post-lunch rhyme circle - Elizabeth✨
-  18. Hot prop - me
-  19. Good knife - myles
-  20. Moth train - me
-  21. Second shelf - Julie
-  22. Aqueduct racetrack - mta ✨
-  23. Bad for poly - Myles/me
-  24. The Forceful jab - klare
-  25. Chlorine breeze - me
-  26. Low fab - graffiti
-  27. Bunny crack - Julie/me✨
-  28. Antigravity zipline - Sarah
-  29. Spreaderbar - Sarah
-  30. Foxy moron - me ✨
-  31. Mantis mezuzah - me ✨
-  32. Flesh colored robe - Sarah ✨
-  33. Nitrogenate - canyon coffee
-  34. Lil honey - canyon coffee barista
-  35. The cult of celery - me/marius
-  36. Loose card - me/sarah
-  37. Dj bang - Sarah
-  38. Tree pussy - me/sarah
-  39. Egg drop - Sarah
-  40. Dull teeth - Sarah
-  41. Lobby hose - citizenM hotel
-  42. Low to intermediate - craft club
-  43. Full frontal lobe - me ✨
-  44. Bag of bags - Abe
-  45. Bumfuck somewhere - Julie ✨
-  46. Whisk action - me
-  47. Skin kiss - me/julie
-  48. Garbage sushi - Julie
-  49. Sin tax - random guy on the street ✨
-  50. Sarah’s sewing debris - lauren
-  51. Loose book - Lauren
-  52. Glove compartment - me ✨
-  53. Rock justice - me/elle
-  54. Kissing concrete - elle
-  55. Pseudocentipede - me/charlie
+  Skeeter puppy (Flora/Julie) 💯
+  Lil ducky (me)
+  Meat hands (Kayleigh)
+  Idiot fetish (Julie) 💯
+  Bad tap (me)
+  Birdy her (me) 💯
+  Stuffed nubbins (Caroline)
+  Bed jug (Phoebe/Omar)
+  Sticky dead sheep (Lauren)
+  Panty blitz (Katherine Heigl) 💯
+  Woke toaster (Julie/Omar/me)
+  Cooties (me)
+  Lavender quintet (me/Marius/Redha)
+  Baby Dior (Lauren/me) 💯
+  Aux cord (immaterial!)
+  Http (pronounced h-titty-p) (Marius/me) 💯
+  Post-lunch rhyme circle (Elizabeth) 💯
+  Hot prop (me)
+  Good knife (Myles)
+  Moth train (me)
+  Second shelf (Julie)
+  Aqueduct racetrack (MTA) 💯
+  Bad for poly (Myles/me)
+  The Forceful jab (Klare)
+  Chlorine breeze (me)
+  Low fab (graffiti)
+  Bunny crack (Julie/me) 💯
+  Antigravity zipline (Sarah)
+  Spreaderbar (Sarah)
+  Foxy moron (me) 💯
+  Mantis mezuzah (me) 💯
+  Flesh colored robe (Sarah) 💯
+  Nitrogenate (Canyon Coffee)
+  Lil honey (Canyon Coffee barista)
+  The cult of celery (me/Marius)
+  Loose card (me/Sarah)
+  Dj bang (Sarah)
+  Tree pussy (me/Sarah)
+  Egg drop (Sarah)
+  Dull teeth (Sarah)
+  Lobby hose (citizenM hotel)
+  Low to intermediate (craft club)
+  Full frontal lobe (me) 💯
+  Bag of bags (Abe)
+  Bumfuck somewhere (Julie) 💯
+  Whisk action (me)
+  Skin kiss (me/Julie)
+  Garbage sushi (Julie)
+  Sin tax (random guy on the street) 💯
+  Sarah’s sewing debris (Lauren)
+  Loose book (Lauren)
+  Glove compartment (me) 💯
+  Rock justice (me/Elle)
+  Kissing concrete (Elle)
+  Pseudocentipede (me/Charlie)
 ---

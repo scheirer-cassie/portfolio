@@ -287,7 +287,7 @@ h1, h2, h3, .name, .path, .hello, .dtitle, .sect, .ptitle, .feedh h2 { font-fami
 .things a { color: var(--ink); text-decoration: none; display: flex; flex-direction: column; gap: 8px; }
 .things a:hover .tname { text-decoration: underline; }
 .tname { font-size: 15.5px; font-weight: 700; line-height: 1.35; }
-.names { margin: 8px 0 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(220px, 100%), 1fr)); gap: 6px 24px; line-height: 1.5; }
+.names { margin: 8px 0 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(200px, 100%), 1fr)); gap: 12px 40px; line-height: 1.5; }
 .minimal .idl { grid-template-columns: minmax(100px, max-content) minmax(0, 1fr); }
 .minimal [data-mason] { margin-top: 8px; }
 /* "items per row" from the CMS (--n); fewer fit when the window is narrow */
@@ -307,3 +307,4 @@ h1, h2, h3, .name, .path, .hello, .dtitle, .sect, .ptitle, .feedh h2 { font-fami
 .sheet [aria-sort="descending"] .colsort::after { content: "\00a0↓"; }
 .lhead { margin: 18px 0 -10px; font-size: 15.5px; border-bottom: 1px solid #bbb; padding-bottom: 4px; }
 .lhead .meta { font-weight: 400; }
+.names .lsrc { display: block; font-size: 13px; color: #666; line-height: 1.35; }
