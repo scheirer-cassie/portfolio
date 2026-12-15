@@ -17,7 +17,7 @@ list_text: |-
   Those who own our asses
   Emergency cafe
   The long way out
-  -- Sometimes always --
+  -- Sometimes always -- @art-of-science
   A coast away
   How far is fun
   I warmed your towel with my tears
@@ -132,7 +132,7 @@ list_text: |-
   Slinging the cream
   Every seventh wave
   My host human’s head
-  -- Artificial horizons @ --
+  -- Artificial horizons -- @performance-of-little-windows
   Asleep in the shower with a banana
   Terminally normal
   Rotting from the bottom up
@@ -154,7 +154,7 @@ list_text: |-
   Accidental death drop
   In the ballpark of hot shit
   Tooth itch
-  -- Friendshaped --
+  -- Friendshaped -- @ten-dollar-story
   I’m an endless candlewick
   Vocabulary of abomination
   A plane out of phase
@@ -284,7 +284,7 @@ list_text: |-
   Dumpster vortex (Julie)
   Billy bob thornton, why are you blonde? (Julie) 💯
   Back in the bucket (mom)
-  -- The loop itself (me) 💯 @titles --
+  -- The loop itself (me) 💯 -- @titles
   He spins his web across me (me) 💯
   Ill gotten balls (Marius)
   Rager in the cornfields (Annabelle’s friend)
@@ -305,22 +305,22 @@ list_text: |-
   Ants in the vacuum (Anna)
   The move is pointe (me)
   Horse trauma (Gavi)
-  To Bethlehem and back (Julie)
+  To Bethlehem and back (Julie) 💯
   Tunnel crime (me)
-  Hopesick (Julie)
+  Hopesick (Julie) 💯
   Ocean trouble (Anna)
   Sufficiently riled (Myles/me)
-  Underbed situation (Sarah)
+  Underbed situation (Sarah) 💯
   Novelty kink (me)
   That look on the train (me)
   Minus neck (me)
   Contact graveyard (me)
   Strategic distraction (me)
-  Fasten the gate (Phoebe)
+  Fasten the gate (Phoebe) 💯
   Spontaneous insemination (me)
   Hot glue and a prayer (Sarah)
   Rock justice (me/Elle)
-  Kissing concrete (Elle) 
-  Pseudocentipede (me/Charlie)
+  Kissing concrete (Elle) 💯
+  Pseudocentipede (me/Charlie) 💯
 medium: []
 ---
