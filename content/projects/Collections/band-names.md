@@ -12,7 +12,7 @@ medium:
   - text
 interactive: false
 list_text: |-
-  2018 - 2023
+  # 2018 - 2023
   Twysted prysms
   Sweaty toes
   Wet bread
@@ -200,7 +200,7 @@ list_text: |-
   The Tipsy soldiers
   Severed sleeves
 
-  2024
+  # 2024
   1. Severe honey
   2. Mr. Rhythmia
   3. Apple scraps
@@ -237,7 +237,7 @@ list_text: |-
   34. Odd size baggage
   35. The slow sippers
 
-  2025
+  # 2025
   1. Fruit for fruit
   2. Baby gauges
   3. The Hidden grapes
@@ -297,7 +297,7 @@ list_text: |-
   57. Exacerbator - me
   58. Choreomania - me
 
-  2026
+  # 2026
   1. Skeeter puppy - flora/Julie ✨
   2. Lil ducky - me
   3. Meat hands - kayleigh

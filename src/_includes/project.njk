@@ -73,13 +73,19 @@ layout: doc.njk
 </div>
 {%- endif %}
 
-{%- if entries.length %}
-<h2 class="sect">## {{ title | lower }} ({{ entries.length }})</h2>
+{%- set groups = entries | listGroups %}
+{%- if groups.length %}
+<h2 class="sect">## {{ title | lower }} ({{ entries | listCount }})</h2>
+{%- for g in groups %}
+{%- if g.heading %}<h3 class="lhead">{{ g.heading }}{% if g.entries.length %} <span class="meta">({{ g.entries.length }})</span>{% endif %}</h3>{% endif %}
+{%- if g.entries.length %}
 <ul class="names">
-{%- for l in entries %}
+{%- for l in g.entries %}
 <li>{{ l }}</li>
 {%- endfor %}
 </ul>
+{%- endif %}
+{%- endfor %}
 {%- endif %}
 
 {%- if shots.length %}

@@ -305,3 +305,5 @@ h1, h2, h3, .name, .path, .hello, .dtitle, .sect, .ptitle, .feedh h2 { font-fami
 .colsort:hover { color: var(--link-hover); text-decoration: underline; }
 .sheet [aria-sort="ascending"] .colsort::after { content: "\00a0↑"; }
 .sheet [aria-sort="descending"] .colsort::after { content: "\00a0↓"; }
+.lhead { margin: 18px 0 -10px; font-size: 15.5px; border-bottom: 1px solid #bbb; padding-bottom: 4px; }
+.lhead .meta { font-weight: 400; }

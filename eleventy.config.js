@@ -177,6 +177,16 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("lines", (text) =>
     String(text ?? "").split(/\r?\n/).map((l) => l.trim()).filter(Boolean)
   );
+  // a text list split at lines starting with "#": [{ heading, entries }]; headings don't count as entries
+  eleventyConfig.addFilter("listGroups", (lines) => {
+    const groups = [{ heading: "", entries: [] }];
+    for (const l of lines) {
+      if (l.startsWith("#")) groups.push({ heading: l.replace(/^#+\s*/, ""), entries: [] });
+      else groups.at(-1).entries.push(l);
+    }
+    return groups.filter((g) => g.heading || g.entries.length);
+  });
+  eleventyConfig.addFilter("listCount", (lines) => lines.filter((l) => !l.startsWith("#")).length);
 
   eleventyConfig.addFilter("isOngoing", (data) => isOngoing(data || {}));
 
