@@ -47,14 +47,14 @@ list_text: |-
   SNUUSS
   Normal fluorescence 💯
   Rocket feet
-  Toastface💯
+  Toastface 💯
   Turtle guts
   Wild yinzers
   The golfing ghosts
   Rubberduction 💯
   Exploding rats
   Orinj
-  Noncommittal💯
+  Noncommittal 💯
   Static warbles
   K-tran
   Green doubt
@@ -65,14 +65,14 @@ list_text: |-
   Smushed legs
   Paul polyester
   Vortex of the womb
-  Dipspit💯
+  Dipspit 💯
   Hot wet grass
   Velvet soup
   Naughty laundry 💯
   Hot oranges
   Numb thumb
   Spherepuncture
-  Slugbottom💯
+  Slugbottom 💯
   Obsessive compulsive lettuce
   Exotic binders
   Jungular
@@ -87,7 +87,7 @@ list_text: |-
   Bloody gum
   Dirty primaries
   Pigeon trash
-  Boot box💯
+  Boot box 💯
   Scisor
   Kabclit
   Pixelshift
@@ -96,7 +96,7 @@ list_text: |-
   Toxic lips
   Scooter fairies
   Raptor attack
-  All trash no gum - ATNG💯
+  All trash no gum - ATNG 💯
   Bill and the basement
   Face patrol
   The denim doctors
@@ -112,7 +112,7 @@ list_text: |-
   Rough exterior
   The lone pomegranate
   Gross toast
-  Sleeve action💯
+  Sleeve action 💯
   Even less alive
   Hot ears
   Wave box
@@ -132,9 +132,9 @@ list_text: |-
   Flesh genie
   Dirt by association
   Nosefat 💯
-  Haptic trash💯
+  Haptic trash 💯
   Kink cake
-  One true Irish man (O’Tim)
+  One true Irish man - O’Tim
   Tape mind
   Yard sauce
   Us thugs
@@ -143,13 +143,13 @@ list_text: |-
   Killspice 💯
   Gator envy
   Ground chip
-  Asymmetrical rectum - asymmectrum
-  Bundle summary💯
+  Asymmetrical rectum - Asymmectrum
+  Bundle summary 💯
   Dirt angels
   Wine crime
   Push content
   Handsome ants
-  The Vertebrae girls💯
+  The vertebrae girls 💯
   Royal chaos
   Dramatic pause
   Mary’s magnet
@@ -170,7 +170,7 @@ list_text: |-
   Mango walk
   Nut gravel
   Crispy liquid
-  The Dad gadgets💯
+  The dad gadgets 💯
   Front cheese
   Solid sixty
   The skin detectives
@@ -190,7 +190,7 @@ list_text: |-
   Small table
   The belle boys
   The lone socks
-  The hobby robbers💯
+  The hobby robbers 💯
   Karpit 💯
   Tricky zipper
   BRNT
@@ -210,9 +210,9 @@ list_text: |-
   The grungey doves
   Bird bones
   Bionic chicken wings
-  Dad cake💯
-  Bag of blades💯
-  Banter banter💯
+  Dad cake 💯
+  Bag of blades 💯
+  Banter banter 💯
   Liminal creatures 💯
   Retro metro mudslide 💯
   The Kitties and the cross
@@ -223,11 +223,11 @@ list_text: |-
   Flash warning
   Spoon assault
   Pinball wizards
-  The beat scholars💯
+  The beat scholars 💯
   Fresh spoons
   Curb
-  Batcrack💯
-  The Pad wrappers
+  Batcrack 💯
+  The pad wrappers
   Mustard custard
   8 dollar bananas
   The bracketeers
@@ -270,11 +270,11 @@ list_text: |-
   Pocket slurpers (Ethan from pgh)
   The Dusty straps (Phoebe)
   Hot metal bridge (me)
-  Extreme leather event (NPR lady, misheard) 💯
+  Extreme leather event (NPR lady) 💯
   Mobile home (Julie)
   The last pickle (Julie/Lex)
   Cigarette ziggurat (Ben) 💯
-  Memorable factor (Midwest football guy’s name)
+  Memorable factor (football guy)
   Lane paint (me)
   Muddy puddle (Naeema)
   Blood bone demon den (Lex) 💯
@@ -313,7 +313,7 @@ list_text: |-
   Lavender quintet (me/Marius/Redha)
   Baby Dior (Lauren/me) 💯
   Aux cord (immaterial!)
-  Http (pronounced h-titty-p) (Marius/me) 💯
+  Http - pronounced h-titty-p (Marius/me) 💯
   Post-lunch rhyme circle (Elizabeth) 💯
   Hot prop (me)
   Good knife (Myles)
@@ -351,6 +351,6 @@ list_text: |-
   Loose book (Lauren)
   Glove compartment (me) 💯
   Rock justice (me/Elle)
-  Kissing concrete (Elle)
+  Kissing concrete (Elle) 
   Pseudocentipede (me/Charlie)
 ---
