@@ -177,6 +177,9 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("lines", (text) =>
     String(text ?? "").split(/\r?\n/).map((l) => l.trim()).filter(Boolean)
   );
+  // "-- crossed out --" → <s>crossed out</s>; everything else is escaped as plain text
+  const esc = (t) => String(t).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+  const struck = (t) => esc(t).replace(/--\s*(.+?)\s*--/g, "<s>$1</s>");
   // a text list split at lines starting with "#": [{ heading, entries }]; headings don't count as entries
   eleventyConfig.addFilter("listGroups", (lines) => {
     const groups = [{ heading: "", entries: [] }];
@@ -185,7 +188,8 @@ export default function (eleventyConfig) {
       else {
         // "Top rack (Phoebe) 💯" → name "Top rack 💯", source "Phoebe": a closing (…) is where it came from
         const m = l.match(/^(.*\S)\s*\(([^()]+)\)\s*(\p{Extended_Pictographic}*)\s*$/u);
-        groups.at(-1).entries.push(m ? { name: m[1] + (m[3] ? " " + m[3] : ""), source: m[2] } : { name: l });
+        const e = m ? { name: m[1] + (m[3] ? " " + m[3] : ""), source: m[2] } : { name: l };
+        groups.at(-1).entries.push({ name: struck(e.name), source: e.source && struck(e.source) });
       }
     }
     return groups.filter((g) => g.heading || g.entries.length);

@@ -125,7 +125,7 @@ content:
           multiple: true
       - name: list_text
         label: "Collection: text list"
-        description: For collections that are just words, like band names. One per line. Start a line with # to make it a heading, e.g. "# 2024" (headings aren't counted). Leave empty to hide.
+        description: For collections that are just words, like band names. One per line. Start a line with # to make it a heading, e.g. "# 2024" (headings aren't counted). End a line with (someone) to show where it came from. Put -- around words to cross them out, e.g. "-- Old name --". Leave empty to hide.
         type: text
       - name: photos
         label: "Collection: photos"

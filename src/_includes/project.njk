@@ -81,7 +81,7 @@ layout: doc.njk
 {%- if g.entries.length %}
 <ul class="names">
 {%- for l in g.entries %}
-<li>{{ l.name }}{% if l.source %}<span class="lsrc">{{ l.source }}</span>{% endif %}</li>
+<li>{{ l.name | safe }}{% if l.source %}<span class="lsrc">{{ l.source | safe }}</span>{% endif %}</li>
 {%- endfor %}
 </ul>
 {%- endif %}
