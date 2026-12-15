@@ -1,10 +1,11 @@
 ---
 title: Syllabot
-listed: false
+listed: true
 categories:
   - design
 start: 2025
-summary: A social robot for learning phonics through embodied, personalized
+summary: >-
+  A social robot for learning phonics through embodied, personalized
   storytelling.
 themes:
   - learning & teaching
