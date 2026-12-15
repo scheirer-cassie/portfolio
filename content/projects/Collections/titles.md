@@ -21,7 +21,7 @@ list_text: |-
   I warmed your towel with my tears
   Home on the Texas highway
   Decked out in Mary
-  Palace of dead culture✨
+  Palace of dead culture 💯
   Gentle drag
   The line of purple
   Infinitude
@@ -43,7 +43,7 @@ list_text: |-
   Mad scientist dominatrix
   Nexus of the universe
   Surrounded by strangers
-  Brown sugar and spiderwebs✨
+  Brown sugar and spiderwebs 💯
   Caves and graves
   A meadow in the dark
   Nepalese Fever Dream
@@ -54,13 +54,13 @@ list_text: |-
   Strawberry fly juice
   The climax of bullshit
   Baby life is best life baby
-  Have you touched any nature lately?✨
+  Have you touched any nature lately? 💯
   Bubbly justice
   Cosmic resonance
   The endocrine fallacy
   Pump it up with love
   Crunchy sheets
-  Indecent exposure✨
+  Indecent exposure 💯
   Hot dark matter
   You smell like the nicest grass
   This house is full of holes
@@ -103,7 +103,7 @@ list_text: |-
   Walking chemical warfare
   Inaccessible space
   Generically jesus
-  Font salad✨
+  Font salad 💯
   Performance of little windows
   Hardly hurt
   Exactitude
@@ -114,8 +114,8 @@ list_text: |-
   Tangible lines
   Flavorful fusion
   O to weep at a creperie sans masque
-  Scrappy and ruthless✨
-  Perfectly whelmed✨
+  Scrappy and ruthless 💯
+  Perfectly whelmed 💯
   Guests in my mind
   Grounded spaz
   Juiciest caboosiest
@@ -142,7 +142,7 @@ list_text: |-
   Snakes in the shower
   The future is noisy
   Conversational virtuoso
-  This godless kneeling✨
+  This godless kneeling 💯
   The knees are on hiatus
   Worship symbiosis
   When the phantom engages with the wind
@@ -157,8 +157,8 @@ list_text: |-
   Vocabulary of abomination
   A plane out of phase
   Linger in the linens
-  Intent to tumble✨
-  The becoming must be ours✨
+  Intent to tumble 💯
+  The becoming must be ours 💯
   Feel the linear region
   Don’t miss the man
   My presence is a nuisance
@@ -173,11 +173,11 @@ list_text: |-
   Show me your ceiling
   Something sharp
   In tote
-  Inexplicable flickering✨
+  Inexplicable flickering 💯
   Sounds like something’s down the alley
   Cartoonify the parable
   Bugs in rome
-  Medded and fedded✨
+  Medded and fedded 💯
   Bug on the plane
   All the mirrors in this house are crooked
   What is it with brothers and death?
@@ -185,15 +185,15 @@ list_text: |-
   Crumby socks
   Me (reflexively) and functional
   Ilona’s dream
-  A little further back ✨
+  A little further back 💯
   Slurpository
   Elena on the corner
   I peaked on the dancefloor
   Clean the cob
   Bowling with wombats
-  Bed judgment ✨
+  Bed judgment 💯
   Nice things that are true
-  Beneficial demolitions✨
+  Beneficial demolitions 💯
   Is this a vent?
   One finger sling
   Get a good hold
@@ -211,7 +211,7 @@ list_text: |-
   Pure adrenaline
   Sipping on a long story
   Autopilot taste
-  Infinite perimeter ✨
+  Infinite perimeter 💯
   Definitely deathly
   Moldy ties
   Fluffy ruffle
@@ -222,103 +222,103 @@ list_text: |-
   Soak up the sog
   Artificial unintelligence
   Seduce him for the soup
-  Kisses for soup✨
+  Kisses for soup 💯
   No hooks just gum
   Thick calved boots
 
-  2024
-  1. When he sees the fairies
-  2. Put me in coach
-  3. Cobwebs begone
-  4. They were working with the instrument
-  5. Future tripping ✨
-  6. Cheap mirrors
-  7. I am a carpet
-  8. On air fryer salmon and the nature of being ✨
-  9. Salutatorian backpack
-  10. Sex loop
-  11. Delicate kitchen
-  12. She be weavin
-  13. Beautifully anonymous
-  14. I am gradually eating my car✨
-  15. Squishy viscera ✨
-  16. Albert in the peripheral
-  17. Infant vandalism
-  18. Syllabus in the refrigerator
-  19. Drill bits in my makeup bag
-  20. Casual misogyny - Marius
-  21. Collective psychosis
-  22. Performative assholery
-  23. Hardly home
-  24. Running on delirium
-  25. On breakups and inertia ✨
-  26. Inhaling the Jewish week
-  27. Wink in the Wild
-  28. Consecutive telepathies
+  # 2024
+  When he sees the fairies
+  Put me in coach
+  Cobwebs begone
+  They were working with the instrument
+  Future tripping 💯
+  Cheap mirrors
+  I am a carpet
+  On air fryer salmon and the nature of being 💯
+  Salutatorian backpack
+  Sex loop
+  Delicate kitchen
+  She be weavin
+  Beautifully anonymous
+  I am gradually eating my car 💯
+  Squishy viscera 💯
+  Albert in the peripheral
+  Infant vandalism
+  Syllabus in the refrigerator
+  Drill bits in my makeup bag
+  Casual misogyny (Marius)
+  Collective psychosis
+  Performative assholery
+  Hardly home
+  Running on delirium
+  On breakups and inertia 💯
+  Inhaling the Jewish week
+  Wink in the Wild
+  Consecutive telepathies
 
-  2025
-  1. ethical theft
-  2. New conclusions
-  3. This union is dangerous
-  4. Strategic misogyny ✨
-  5. Quite a splendid affair
-  6. My rabbit in your room
-  7. Bed crimes✨
-  8. Stick and stab
-  9. Fake precipitation
-  10. Delectable slop — rowan
-  11. Lurking in the marshes — phoebe/cass
-  12. Ego sabotage — guy 1 on hinge ✨
-  13. Grave offenses — guy 2 on hinge
-  14. Squishy grenade — julie
-  15. Bad teeth and small dogs — Julie
-  16. To catch a bird and keep her — phoebe✨
-  17. Addicted to the blush — me
-  18. A new kind of fun — me
-  19. Communing with my objects — Julie✨
-  20. Woven accountabilities — nichelle
-  21. Nap dreams — Julie
-  22. Stuck on Cher — nichelle
-  23. Dumpster vortex — julie
-  24. Billy bob thornton, why are you blonde? — julie✨
-  25. Back in the bucket - mom
-  26. The loop itself - me ✨
-  27. He spins his web across me - me ✨
-  28. Ill gotten balls - marius
-  29. Rager in the cornfields - Annabelle’s friend
-  30. A simple obscurity - me
-  31. Mad at the mirror - reel
-  32. One thousand vests - Calder exhibit
-  33. Platitude cooking - dad
+  # 2025
+  ethical theft
+  New conclusions
+  This union is dangerous
+  Strategic misogyny 💯
+  Quite a splendid affair
+  My rabbit in your room
+  Bed crimes 💯
+  Stick and stab
+  Fake precipitation
+  Delectable slop (Rowan)
+  Lurking in the marshes (Phoebe/Cass)
+  Ego sabotage (guy 1 on Hinge) 💯
+  Grave offenses (guy 2 on Hinge)
+  Squishy grenade (Julie)
+  Bad teeth and small dogs (Julie)
+  To catch a bird and keep her (Phoebe) 💯
+  Addicted to the blush (me)
+  A new kind of fun (me)
+  Communing with my objects (Julie) 💯
+  Woven accountabilities (Nichelle)
+  Nap dreams (Julie)
+  Stuck on Cher (Nichelle)
+  Dumpster vortex (Julie)
+  Billy bob thornton, why are you blonde? (Julie) 💯
+  Back in the bucket (mom)
+  The loop itself (me) 💯
+  He spins his web across me (me) 💯
+  Ill gotten balls (Marius)
+  Rager in the cornfields (Annabelle’s friend)
+  A simple obscurity (me)
+  Mad at the mirror (reel)
+  One thousand vests (Calder exhibit)
+  Platitude cooking (dad)
 
   # 2026
-  1. The old cold - me
-  2. Associative under addition - marius
-  3. Ego death in the Photo Booth - Myles/me
-  4. Artificial carbonation - me
-  5. Directions for impregnating water - Joseph priestly
-  6. Permissionary prostitution - me
-  7. The essence of the m train - me
-  8. Donut holes on the dance floor - myles
-  9. Ants in the vacuum - Anna
-  10. The move is pointe - me
-  11. Horse trauma - gavi
-  12. Bethlehem and back - Julie
-  13. Tunnel crime - me
-  14. Hopesick - Julie
-  15. Ocean trouble - Anna
-  16. Sufficiently riled - Myles/me
-  17. Underbed situation - sarah
-  18. Novelty kink - me
-  19. Spooky inflation - sarah
-  20. I was thinking soup - me/sarah
-  21. That look on the train - me
-  22. Minus neck - me
-  23. Contact graveyard - me
-  24. Strategic distraction - me
-  25. Fasten the gate - phoebe
-  26. Spontaneous insemination -
-  27. No warning just vibes - sarah
-  28. Hot glue and a prayer - sarah
+  The old cold (me)
+  Associative under addition (Marius)
+  Ego death in the Photo Booth (Myles/me)
+  Artificial carbonation (me)
+  Directions for impregnating water (Joseph Priestley)
+  Permissionary prostitution (me)
+  The essence of the m train (me)
+  Donut holes on the dance floor (Myles)
+  Ants in the vacuum (Anna)
+  The move is pointe (me)
+  Horse trauma (Gavi)
+  Bethlehem and back (Julie)
+  Tunnel crime (me)
+  Hopesick (Julie)
+  Ocean trouble (Anna)
+  Sufficiently riled (Myles/me)
+  Underbed situation (Sarah)
+  Novelty kink (me)
+  Spooky inflation (Sarah)
+  I was thinking soup (me/Sarah)
+  That look on the train (me)
+  Minus neck (me)
+  Contact graveyard (me)
+  Strategic distraction (me)
+  Fasten the gate (Phoebe)
+  Spontaneous insemination
+  No warning just vibes (Sarah)
+  Hot glue and a prayer (Sarah)
 medium: []
 ---
