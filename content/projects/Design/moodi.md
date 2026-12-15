@@ -1,6 +1,6 @@
 ---
 title: Moodi
-listed: false
+listed: true
 categories:
   - design
 start: 2024
