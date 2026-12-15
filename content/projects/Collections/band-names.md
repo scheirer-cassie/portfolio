@@ -350,7 +350,4 @@ list_text: |-
   Sarah’s sewing debris (Lauren)
   Loose book (Lauren)
   Glove compartment (me) 💯
-  Rock justice (me/Elle)
-  Kissing concrete (Elle) 
-  Pseudocentipede (me/Charlie)
 ---
