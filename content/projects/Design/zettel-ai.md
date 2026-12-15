@@ -11,6 +11,6 @@ themes:
   - perception & representation
   - science & technology
 interactive: false
-hero: /src/images/favicon-directions-selection.png
+hero: /src/images/screenshot-2026-12-14-at-8-33-09-pm.png
 medium: []
 ---
