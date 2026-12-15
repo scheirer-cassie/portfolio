@@ -11,5 +11,6 @@ themes:
   - perception & representation
   - science & technology
 interactive: false
+hero: /src/images/screenshot-2026-12-14-at-8-09-58-pm.png
 medium: []
 ---
