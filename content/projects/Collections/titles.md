@@ -15,7 +15,7 @@ list_text: |-
   Those who own our asses
   Emergency cafe
   The long way out
-  Sometimes always
+  -- Sometimes always --
   A coast away
   How far is fun
   I warmed your towel with my tears
@@ -104,7 +104,7 @@ list_text: |-
   Inaccessible space
   Generically jesus
   Font salad 💯
-  Performance of little windows
+  -- Performance of little windows --
   Hardly hurt
   Exactitude
   There’s always a time and place for pink
@@ -113,7 +113,7 @@ list_text: |-
   Boy between vehicles
   Tangible lines
   Flavorful fusion
-  O to weep at a creperie sans masque
+  -- O to weep at a creperie sans masque --
   Scrappy and ruthless 💯
   Perfectly whelmed 💯
   Guests in my mind
@@ -130,7 +130,7 @@ list_text: |-
   Slinging the cream
   Every seventh wave
   My host human’s head
-  Artificial horizons
+  -- Artificial horizons --
   Asleep in the shower with a banana
   Terminally normal
   Rotting from the bottom up
@@ -152,7 +152,7 @@ list_text: |-
   Accidental death drop
   In the ballpark of hot shit
   Tooth itch
-  Friendshaped
+  -- Friendshaped --
   I’m an endless candlewick
   Vocabulary of abomination
   A plane out of phase
@@ -215,7 +215,7 @@ list_text: |-
   Definitely deathly
   Moldy ties
   Fluffy ruffle
-  Let them soak
+  Let them soak 💯
   Human jacket
   Making dinner in my bsf’s pocket
   Fish sticks and fentanyl
@@ -246,7 +246,7 @@ list_text: |-
   Infant vandalism
   Syllabus in the refrigerator
   Drill bits in my makeup bag
-  Casual misogyny (Marius)
+  Casual misogyny 💯
   Collective psychosis
   Performative assholery
   Hardly home
@@ -257,7 +257,7 @@ list_text: |-
   Consecutive telepathies
 
   # 2025
-  ethical theft
+  Ethical theft
   New conclusions
   This union is dangerous
   Strategic misogyny 💯
@@ -295,30 +295,30 @@ list_text: |-
   The old cold (me)
   Associative under addition (Marius)
   Ego death in the Photo Booth (Myles/me)
-  Artificial carbonation (me)
-  Directions for impregnating water (Joseph Priestley)
-  Permissionary prostitution (me)
+  Artificial carbonation (me) 💯
+  Directions for impregnating water (Joseph Priestley) 💯
+  Permissionary prostitution (me) 💯
   The essence of the m train (me)
   Donut holes on the dance floor (Myles)
   Ants in the vacuum (Anna)
   The move is pointe (me)
   Horse trauma (Gavi)
-  Bethlehem and back (Julie)
+  To Bethlehem and back (Julie)
   Tunnel crime (me)
   Hopesick (Julie)
   Ocean trouble (Anna)
   Sufficiently riled (Myles/me)
   Underbed situation (Sarah)
   Novelty kink (me)
-  Spooky inflation (Sarah)
-  I was thinking soup (me/Sarah)
   That look on the train (me)
   Minus neck (me)
   Contact graveyard (me)
   Strategic distraction (me)
   Fasten the gate (Phoebe)
-  Spontaneous insemination
-  No warning just vibes (Sarah)
+  Spontaneous insemination (me)
   Hot glue and a prayer (Sarah)
+  Rock justice (me/Elle)
+  Kissing concrete (Elle) 
+  Pseudocentipede (me/Charlie)
 medium: []
 ---
