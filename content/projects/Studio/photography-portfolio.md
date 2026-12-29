@@ -123,19 +123,19 @@ photo_details:
     camera: Canon EOS R5
   - photo: /src/images/old-photography-portfolio-007.jpg
     date: "2026"
-    location: Brooklyn Bridge, NYC
+    location: Brooklyn, NYC
     camera: Canon EOS R5
   - photo: /src/images/old-photography-portfolio-008.jpg
     date: "2026"
-    location: Brooklyn Bridge, NYC
+    location: Brooklyn, NYC
     camera: Canon EOS R5
   - photo: /src/images/old-photography-portfolio-010.jpg
     date: "2026"
-    location: Brooklyn Bridge, NYC
+    location: Brooklyn, NYC
     camera: Canon EOS R5
   - photo: /src/images/old-photography-portfolio-011.jpg
     date: "2026"
-    location: Brooklyn Bridge, NYC
+    location: Brooklyn, NYC
     camera: Canon EOS R5
   - photo: /src/images/old-photography-portfolio-012.jpg
     date: "2026"
