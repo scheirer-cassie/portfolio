@@ -8,5 +8,5 @@ film_exists: yes
 og_price: $700 (est)
 adjusted_price: $1440 (est)
 bought_for: gift
-source: Lex
+source: Lex Scheirer
 ---
