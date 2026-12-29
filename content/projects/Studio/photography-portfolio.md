@@ -29,7 +29,6 @@ photos:
   - /src/images/old-photography-portfolio-017.jpg
   - /src/images/old-photography-portfolio-019.jpg
   - /src/images/old-photography-portfolio-020.jpg
-  - /src/images/old-photography-portfolio-021.jpg
   - /src/images/old-photography-portfolio-023.jpg
   - /src/images/old-photography-portfolio-024.jpg
   - /src/images/old-photography-portfolio-026.jpg
@@ -166,10 +165,6 @@ photo_details:
     location: Reykjavik, Iceland
     camera: Yashica Mat-124
   - photo: /src/images/old-photography-portfolio-020.jpg
-    date: "2025"
-    location: Reykjavik, Iceland
-    camera: Yashica Mat-124
-  - photo: /src/images/old-photography-portfolio-021.jpg
     date: "2025"
     location: Reykjavik, Iceland
     camera: Yashica Mat-124
