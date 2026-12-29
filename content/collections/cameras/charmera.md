@@ -10,5 +10,5 @@ film_exists: n/a
 og_price: "35"
 adjusted_price: "35"
 bought_for: gift
-source: Jaycee
+source: Jaycee Sansom
 ---
