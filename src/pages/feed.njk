@@ -8,7 +8,7 @@ eleventyExcludeFromCollections: true
 <subtitle>Notes, progress and news from my work.</subtitle>
 <link href="{{ site.url }}/updates/feed.xml" rel="self"/>
 <link href="{{ site.url }}/updates/"/>
-<updated>{{ collections.updates | getNewestCollectionItemDate | dateToRfc3339 }}</updated>
+<updated>{% if collections.updates.length %}{{ collections.updates | getNewestCollectionItemDate | dateToRfc3339 }}{% else %}{{ page.date | dateToRfc3339 }}{% endif %}</updated>
 <id>{{ site.url }}/updates/</id>
 <author><name>{{ site.name }}</name></author>
 {%- for u in collections.updates %}

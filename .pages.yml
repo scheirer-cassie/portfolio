@@ -274,6 +274,11 @@ content:
         required: true
         options:
           format: yyyy-MM-dd
+      - name: draft
+        label: Draft
+        description: On = hidden from the published site. Turn off when the update is ready.
+        type: boolean
+        default: false
       - name: project
         label: Related project(s)
         description: Project file names without ".md", e.g. touchbase.

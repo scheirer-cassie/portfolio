@@ -77,6 +77,12 @@ export default function (eleventyConfig) {
   eleventyConfig.ignores.add("README.md");
   eleventyConfig.ignores.add("PLAN.md");
 
+  // "draft: true" (the "Draft" switch on updates in Pages CMS) keeps a page off the published
+  // site completely: no page, no lists, no feed. `npm start` still shows drafts.
+  eleventyConfig.addPreprocessor("drafts", "md", (data) => {
+    if (data.draft === true && process.env.ELEVENTY_RUN_MODE !== "serve") return false;
+  });
+
   // ---- collections (all generated from frontmatter) ----------------------
   // "listed: false" (the "Show in project lists" switch in Pages CMS) keeps a project
   // out of every list and the nav; its own page is still built and reachable by link.
