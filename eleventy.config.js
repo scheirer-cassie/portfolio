@@ -54,6 +54,7 @@ export default function (eleventyConfig) {
     formats: ["webp", "jpeg"],
     widths: [480, 960, 1600],
     failOnError: false,
+    sharpOptions: { animated: true }, // animated GIFs stay animated (as WebP); the JPEG fallback is the first frame
     htmlOptions: {
       imgAttributes: { loading: "lazy", decoding: "async" },
     },

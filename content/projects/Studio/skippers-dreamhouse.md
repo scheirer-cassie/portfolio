@@ -17,6 +17,13 @@ materials: Interactive sculpture. Barbie doll, yarn, newspaper, film prints,
 context: Interactivity and Computation, Fall 2018
 collaborators: Olivia Cunnally
 tint: "#e9a3b8"
+hero: /src/images/old-skippers-dreamhouse-001.jpg
+photos:
+  - /src/images/old-skippers-dreamhouse-002.jpg
+  - /src/images/old-skippers-dreamhouse-003.jpg
+  - /src/images/old-skippers-dreamhouse-004.jpg
+  - /src/images/old-skippers-dreamhouse-005.jpg
+  - /src/images/old-skippers-dreamhouse-006.jpg
 ---
 This project was an experimental one, as my professor (Golan Levin) had never assigned a project using Arduino before. There weren’t many limits to what we could create. The only guideline was to make a physical, interactive “automaton,” which in the process must teach us how to use sensors and moving pieces in our artwork—and may contain a creepy element, if desired, as the due date was right after Halloween.
 

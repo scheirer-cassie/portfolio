@@ -16,6 +16,7 @@ interactive: true
 materials: Installation. Graphite on paper, chair, ladder; 12’ x 4’ x 4’.
 context: Artist Writing, Fall 2021
 tint: "#d8d2c4"
+hero: /src/images/old-art-of-science-001.jpg
 ---
 This piece tells the story of how my art practice thematically matured from a coping mechanism for my anxiety to an exploration of queer joy.
 

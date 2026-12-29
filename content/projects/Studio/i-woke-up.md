@@ -15,6 +15,25 @@ interactive: true
 materials: Sculpture, installation, and generative animation. Various dimensions.
 context: The Self and the Human Being, Fall 2018
 tint: "#e4c2a0"
+hero: /src/images/old-i-woke-up-001.jpg
+photos:
+  - /src/images/old-i-woke-up-002.jpg
+  - /src/images/old-i-woke-up-003.jpg
+  - /src/images/old-i-woke-up-004.jpg
+  - /src/images/old-i-woke-up-005.jpg
+  - /src/images/old-i-woke-up-006.jpg
+  - /src/images/old-i-woke-up-007.jpg
+  - /src/images/old-i-woke-up-008.jpg
+  - /src/images/old-i-woke-up-009.jpg
+  - /src/images/old-i-woke-up-010.jpg
+  - /src/images/old-i-woke-up-011.jpg
+  - /src/images/old-i-woke-up-012.jpg
+  - /src/images/old-i-woke-up-013.jpg
+  - /src/images/old-i-woke-up-014.jpg
+  - /src/images/old-i-woke-up-015.jpg
+  - /src/images/old-i-woke-up-016.jpg
+  - /src/images/old-i-woke-up-017.jpg
+  - /src/images/old-i-woke-up-018.jpg
 ---
 For my first concept studio, my professor tasked us to design an alter ego and make art with it for the entire semester. I transformed into Ahnxe, my anxious self, and created four pieces that illustrate how my anxious brain interacts with the world.
 

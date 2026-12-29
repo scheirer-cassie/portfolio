@@ -16,6 +16,27 @@ interactive: false
 materials: Computational photography. Mechanically generated images.
 context: Experimental Capture, Spring 2020
 tint: "#e96aa0"
+hero: /src/images/old-helix-001.jpg
+photos:
+  - /src/images/old-helix-002.gif
+  - /src/images/old-helix-003.jpg
+  - /src/images/old-helix-004.jpg
+  - /src/images/old-helix-005.jpg
+  - /src/images/old-helix-006.jpg
+  - /src/images/old-helix-007.jpg
+  - /src/images/old-helix-008.jpg
+  - /src/images/old-helix-009.jpg
+  - /src/images/old-helix-010.jpg
+  - /src/images/old-helix-011.jpg
+  - /src/images/old-helix-012.jpg
+  - /src/images/old-helix-013.gif
+  - /src/images/old-helix-014.gif
+  - /src/images/old-helix-015.jpg
+  - /src/images/old-helix-016.jpg
+  - /src/images/old-helix-017.jpg
+  - /src/images/old-helix-018.jpg
+  - /src/images/old-helix-019.jpg
+  - /src/images/old-helix-020.jpg
 ---
 For my final project in ExCap, I built a slit-scanning machine to capture spatiotemporal views of personal objects, which resulted in a self-portrait series.
 

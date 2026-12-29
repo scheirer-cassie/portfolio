@@ -15,6 +15,13 @@ interactive: true
 materials: Interactive sculpture. Stainless steel, spray paint; 6.5’ x 3’ x 3’.
 context: Systems and Processes, Fall 2019
 tint: "#b5c7d3"
+hero: /src/images/old-wait-001.jpg
+photos:
+  - /src/images/old-wait-002.jpg
+  - /src/images/old-wait-003.jpg
+  - /src/images/old-wait-004.jpg
+  - /src/images/old-wait-005.jpg
+  - /src/images/old-wait-006.jpg
 ---
 For our second project we had to “disrupt the stability” of a system, so I chose to approach it literally and make a piece having to do with balance. In my initial brainstorming I was inspired by Alexander Calder, whose sculptures are very dependent on physics and incorporate 3D space in an unconventional way, so I wanted to make something with a similar goal.
 

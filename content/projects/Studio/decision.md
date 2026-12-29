@@ -18,6 +18,16 @@ interactive: true
 materials: Game. Ink on paper, acrylic, tape, binder clips; 8.5” x 11” x 60 pages.
 context: Artist Writing, Fall 2021
 tint: "#e8e2c8"
+hero: /src/images/old-decision-001.jpg
+photos:
+  - /src/images/old-decision-002.jpg
+  - /src/images/old-decision-003.jpg
+  - /src/images/old-decision-004.jpg
+  - /src/images/old-decision-005.jpg
+  - /src/images/old-decision-006.jpg
+  - /src/images/old-decision-007.jpg
+  - /src/images/old-decision-008.jpg
+  - /src/images/old-decision-009.jpg
 ---
 ### Artist Statement
 

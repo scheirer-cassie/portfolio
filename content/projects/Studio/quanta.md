@@ -15,6 +15,20 @@ interactive: true
 materials: Virtual reality installation. 3:23.
 context: Color Theory, Spring 2021
 tint: "#8fb3e0"
+hero: /src/images/old-quanta-001.jpg
+photos:
+  - /src/images/old-quanta-002.jpg
+  - /src/images/old-quanta-003.jpg
+  - /src/images/old-quanta-004.jpg
+  - /src/images/old-quanta-005.jpg
+  - /src/images/old-quanta-006.jpg
+  - /src/images/old-quanta-007.jpg
+  - /src/images/old-quanta-008.jpg
+  - /src/images/old-quanta-009.jpg
+  - /src/images/old-quanta-010.jpg
+  - /src/images/old-quanta-011.jpg
+  - /src/images/old-quanta-012.jpg
+  - /src/images/old-quanta-013.jpg
 ---
 ### Artist Statement
 
