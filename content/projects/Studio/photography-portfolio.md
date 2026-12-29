@@ -117,4 +117,3 @@ photos:
   - /src/images/old-photography-portfolio-103.jpg
   - /src/images/old-photography-portfolio-104.jpg
 ---
-[Selected analog & digital images, 2014–present. Add a short intro and drop photos into this folder.]
