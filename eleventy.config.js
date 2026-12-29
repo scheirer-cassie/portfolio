@@ -286,12 +286,17 @@ export default function (eleventyConfig) {
     const plain = (v) => (text(v) ? [{ text: text(v) }] : []);
     // "Canon EOS R5", "EOS R5", "canon-eos-r5" and "canon eos r5" are all the same camera
     const key = (v) => text(v).toLowerCase().replace(/\.md$/, "").replace(/[^\p{L}\p{N}]+/gu, "");
-    const cam = key(d.camera) && (items || []).find((i) => {
-      if (i.data.inCollection !== "cameras") return false;
+    const cams = (items || []).filter((i) => i.data.inCollection === "cameras");
+    const words = (v) => text(v).toLowerCase().split(/[^\p{L}\p{N}]+/u).filter(Boolean);
+    const exact = key(d.camera) && cams.find((i) => {
       const full = text(i.data.title), brand = text(i.data.brand);
       const model = brand && full.startsWith(brand + " ") ? full.slice(brand.length + 1) : full;
       return [i.fileSlug, full, model].some((n) => key(n) === key(d.camera));
     });
+    // a shortened name ("Canon 80D" for "Canon EOS 80D") counts too, if it fits only one camera
+    const typed = words(d.camera);
+    const loose = typed.length > 1 ? cams.filter((i) => typed.every((w) => words(i.data.title).includes(w))) : [];
+    const cam = exact || (loose.length === 1 ? loose[0] : null);
     return [
       ["date", plain(d.date)],
       ["location", plain(d.location)],
