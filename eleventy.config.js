@@ -270,6 +270,35 @@ export default function (eleventyConfig) {
     if (!fs.existsSync(full)) return null;
     return "/" + path.relative(".", full).split(path.sep).join("/");
   });
+  // flip book: the "Photo details" entry for one photo (matched by file name), as
+  // [[label, [{ text, url }, …]], …] with blanks left out. "series" holds project file names,
+  // shown as links to those projects; a name with no matching project is shown as plain text.
+  // "camera" links to its page in the cameras collection when its name (or file name) is there.
+  eleventyConfig.addFilter("photoInfo", (file, details, projects, items) => {
+    const name = (f) => path.basename(String((f && typeof f === "object" ? f.src : f) || ""));
+    const d = asList(details).find((x) => x && x.photo && name(x.photo) === name(file)) || {};
+    const text = (v) => (v instanceof Date ? v.toISOString().slice(0, 10) : String(v ?? "").trim());
+    const series = asList(d.series).map(text).filter(Boolean).map((s) => {
+      const slug = s.replace(/^@/, "").replace(/\.md$/, "");
+      const p = (projects || []).find((x) => x.data.slug === slug);
+      return p ? { text: p.data.title, url: p.url } : { text: s };
+    });
+    const plain = (v) => (text(v) ? [{ text: text(v) }] : []);
+    // "Canon EOS R5", "EOS R5", "canon-eos-r5" and "canon eos r5" are all the same camera
+    const key = (v) => text(v).toLowerCase().replace(/\.md$/, "").replace(/[^\p{L}\p{N}]+/gu, "");
+    const cam = key(d.camera) && (items || []).find((i) => {
+      if (i.data.inCollection !== "cameras") return false;
+      const full = text(i.data.title), brand = text(i.data.brand);
+      const model = brand && full.startsWith(brand + " ") ? full.slice(brand.length + 1) : full;
+      return [i.fileSlug, full, model].some((n) => key(n) === key(d.camera));
+    });
+    return [
+      ["date", plain(d.date)],
+      ["location", plain(d.location)],
+      ["camera", cam ? [{ text: cam.data.title, url: cam.url }] : plain(d.camera)],
+      ["series", series],
+    ].filter((r) => r[1].length);
+  });
   eleventyConfig.addFilter("imgAlt", (file, fallback) =>
     (file && typeof file === "object" && file.alt) || fallback || ""
   );

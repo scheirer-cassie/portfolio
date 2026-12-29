@@ -134,6 +134,40 @@ content:
         options:
           media: images
           multiple: true
+      - name: flipbook
+        label: "Collection: flip book"
+        description: On = clicking a photo opens it on its own, with its details and arrows to move between photos.
+        type: boolean
+        default: false
+      - name: photo_details
+        label: "Collection: photo details"
+        description: Date, location, camera and series, shown under each photo in the flip book. Blank ones are left out.
+        type: object
+        list: true
+        fields:
+          - name: photo
+            label: Photo
+            description: Pick the same photo that is in the list above.
+            type: image
+            options:
+              media: images
+          - name: date
+            label: Date
+            description: Written however you like, e.g. 2019 or "Summer 2019".
+            type: string
+          - name: location
+            label: Location
+            description: Public, so write only as much as you want visitors to see, e.g. "Reykjavík, Iceland".
+            type: string
+          - name: camera
+            label: Camera
+            description: Links to the camera's page if it's in your cameras collection, e.g. "Canon EOS R5" or canon-eos-r5.
+            type: string
+          - name: series
+            label: Series
+            description: The photo series (projects) this photo is part of. Project file names without ".md", e.g. performance-of-little-windows. Each one links to that project.
+            type: string
+            list: true
       - name: per_row
         label: "Collection: items per row"
         description: How many cards or photos sit side by side, from 1 to 6. Narrow screens show fewer. Leave empty for the usual layout.

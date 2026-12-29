@@ -134,6 +134,90 @@
     grid.classList.add("is-masonry");
   }
 
+  // ---------- flip book: one photo at a time ----------
+  // Any a[data-flip] opens the page's <dialog class="flip">; the links on the page, in order, are its pages.
+  var flipAt = 0;
+  function flipLinks() { return document.querySelectorAll("a[data-flip]"); }
+  function flipShow(i) {
+    var box = document.querySelector("dialog.flip"), links = flipLinks(), a = links[i];
+    if (!box || !a) return;
+    flipAt = i;
+    var info = JSON.parse(a.getAttribute("data-flip"));
+    var old = box.querySelector(".flipstage img"), img = document.createElement("img");
+    img.alt = a.querySelector("img").alt;
+    img.src = a.href;
+    old.replaceWith(img); // a new element, so the last photo never lingers
+    box.querySelector(".flipn").textContent = (i + 1) + " / " + links.length;
+    var dl = box.querySelector(".flipmeta");
+    dl.textContent = "";
+    info.forEach(function (r) {
+      var row = document.createElement("div"), dt = document.createElement("dt"), dd = document.createElement("dd");
+      dt.textContent = r[0];
+      r[1].forEach(function (v, n) {
+        var el = v.url ? document.createElement("a") : document.createElement("span");
+        el.textContent = v.text;
+        if (v.url) el.href = v.url;
+        if (n) dd.appendChild(document.createTextNode(", "));
+        dd.appendChild(el);
+      });
+      row.appendChild(dt); row.appendChild(dd); dl.appendChild(row);
+    });
+    // aria-disabled, not disabled: keyboard focus stays on the button at either end
+    box.querySelector('[data-flip-go="-1"]').setAttribute("aria-disabled", String(i === 0));
+    box.querySelector('[data-flip-go="1"]').setAttribute("aria-disabled", String(i === links.length - 1));
+    [i + 1, i - 1].forEach(function (n) { if (links[n]) new Image().src = links[n].href; });
+  }
+  function flipPlace() { // the book starts where the content column does
+    var box = document.querySelector("dialog.flip"), col = document.querySelector(".content");
+    if (box && col) box.style.setProperty("--flip-left", Math.max(0, col.getBoundingClientRect().left - 28) + "px");
+  }
+  function flipGo(d) { if (flipLinks()[flipAt + d]) flipShow(flipAt + d); }
+  document.addEventListener("click", function (e) {
+    var box = document.querySelector("dialog.flip");
+    if (!box || !box.showModal) return;
+    var a = e.target.closest("a[data-flip]"), go = e.target.closest("[data-flip-go]");
+    if (a) {
+      if (e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return; // new tab etc. still work
+      e.preventDefault();
+      flipShow(Array.prototype.indexOf.call(flipLinks(), a));
+      // Beside the nav it covers only the content, so it isn't modal: the nav keeps working.
+      // Whatever it covers is switched off until it closes. On narrow screens it fills the window.
+      var wide = window.matchMedia("(min-width: 901px)").matches;
+      var under = wide ? Array.prototype.filter.call(box.parentNode.children, function (c) { return c !== box; }) : [];
+      flipPlace();
+      under.forEach(function (c) { c.inert = true; });
+      if (wide) box.show(); else box.showModal();
+      box.addEventListener("close", function () {
+        under.forEach(function (c) { c.inert = false; });
+        var last = flipLinks()[flipAt]; // land on the photo you were looking at
+        if (last) { last.focus({ preventScroll: true }); last.scrollIntoView({ block: "center" }); }
+      }, { once: true });
+    } else if (go) flipGo(Number(go.getAttribute("data-flip-go")));
+    else if (e.target.closest("[data-flip-close]")) box.close();
+    else if (box.open) { // this page's own nav link goes back to the grid
+      var here = e.target.closest(".side a[href]");
+      if (here && here.pathname === location.pathname && !e.metaKey && !e.ctrlKey && !e.shiftKey) box.close();
+    }
+  });
+  window.addEventListener("resize", flipPlace);
+  document.addEventListener("keydown", function (e) {
+    var box = document.querySelector("dialog.flip[open]");
+    if (!box || e.altKey || e.metaKey || e.ctrlKey) return;
+    if (e.key === "Escape") { e.preventDefault(); box.close(); return; }
+    if (e.key === "ArrowRight" || e.key === "ArrowLeft") { e.preventDefault(); flipGo(e.key === "ArrowRight" ? 1 : -1); }
+  });
+  var flipX = null, flipY = 0;
+  document.addEventListener("touchstart", function (e) {
+    flipX = e.touches.length === 1 && e.target.closest("dialog.flip") ? e.touches[0].clientX : null;
+    flipY = e.touches[0].clientY;
+  }, { passive: true });
+  document.addEventListener("touchend", function (e) {
+    if (flipX === null) return;
+    var dx = e.changedTouches[0].clientX - flipX, dy = e.changedTouches[0].clientY - flipY;
+    flipX = null;
+    if (Math.abs(dx) > 50 && Math.abs(dx) > 2 * Math.abs(dy)) flipGo(dx < 0 ? 1 : -1);
+  });
+
   // ---------- collections: cards or table (?view=table) ----------
   function showView() {
     var btns = document.querySelectorAll("[data-view]");

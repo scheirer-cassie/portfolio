@@ -313,3 +313,24 @@ h1, h2, h3, .name, .path, .hello, .dtitle, .sect, .ptitle, .feedh h2 { font-fami
 .cmeta .cyears { margin-left: auto; color: #999; }
 .ctype a { color: var(--ink-quiet); }
 .ctype a:hover { color: var(--link-hover); }
+
+/* ---------- flip book: one photo at a time ---------- */
+.flip { position: fixed; inset: 0; z-index: 5; width: auto; height: auto; max-width: none; max-height: none; margin: 0; padding: 18px 28px 16px; border: 0; background: var(--bg); color: var(--ink); }
+.doc.minimal > .flip { max-width: none; } /* not the 46rem text column */
+.flip[open] { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; gap: 10px; }
+html:has(.flip[open]) { overflow: hidden; }
+@media (min-width: 901px) { .flip { left: var(--flip-left, 0); } } /* set by site.js: leaves the nav showing */
+.flipbar { display: flex; justify-content: flex-end; margin-bottom: 18px; font-size: var(--fs-meta); }
+.flip button { color: var(--link); white-space: nowrap; }
+.flip button:hover { color: var(--link-hover); }
+.flip button[aria-disabled="true"] { color: #767676; cursor: default; text-decoration: none; }
+.flipstage { display: grid; place-items: center; min-height: 0; container-type: size; }
+/* 86px under the photo is kept for its four lines of details, so photos don't change size between pages */
+.flipstage img { max-width: 100cqw; max-height: calc(100cqh - 86px); width: auto; }
+.flipfoot { display: flex; justify-content: space-between; }
+.flipfoot button { font-size: 36px; font-weight: 700; line-height: 1; padding: 0 12px; margin: 0 -12px; } /* the padding only makes them easier to hit */
+.flipmeta { margin: 0; padding-top: 6px; min-height: 86px; width: 0; min-width: 100%; font-size: var(--fs-meta); line-height: 1.35; } /* one per line, as wide as the photo */
+.flipmeta dt, .flipmeta dd { display: inline; margin: 0; }
+.flipmeta dt { color: #666; }
+.flipmeta dt::after { content: ": "; }
+@media (max-width: 600px) { .flip { padding: 14px 14px 16px; } }

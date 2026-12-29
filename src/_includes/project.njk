@@ -31,7 +31,12 @@ layout: doc.njk
 {%- set shots = photos | aslist %}
 {%- set cols = per_row | perRow %}
 {%- if hero or not (things.length or entries.length or shots.length) %}{# no empty box above a full collection #}
+{%- set heroSrc = hero | imgSrc(page.inputPath) %}
+{%- if flipbook and shots.length and heroSrc %}
+<a class="imglink" href="{{ heroSrc }}" data-flip="{{ hero | photoInfo(photo_details, collections.allProjects, collections.items) | dump }}">{{ pic(hero, page.inputPath, hero_alt or title, "hero", tint, "(min-width: 1200px) 840px, 100vw", "hero image") }}</a>
+{%- else %}
 {{ pic(hero, page.inputPath, hero_alt or title, "hero", tint, "(min-width: 1200px) 840px, 100vw", "hero image") }}
+{%- endif %}
 {%- endif %}
 
 {%- if research_question %}
@@ -93,9 +98,20 @@ layout: doc.njk
 <div class="mason{% if cols > 3 %} broad{% endif %}" data-mason{% if cols %} style="--n:{{ cols }}"{% endif %}>
 {%- for img in shots %}
 {%- set full = img | imgSrc(page.inputPath) %}
-<a class="imglink" href="{{ full or page.url }}">{{ pic(img, page.inputPath, title + " — photo " + loop.index, "whole", "#e4e4e4", "(min-width: 900px) 360px, 100vw") }}</a>
+<a class="imglink" href="{{ full or page.url }}"{% if flipbook and full %} data-flip="{{ img | photoInfo(photo_details, collections.allProjects, collections.items) | dump }}"{% endif %}>{{ pic(img, page.inputPath, title + " — photo " + loop.index, "whole", "#e4e4e4", "(min-width: 900px) 360px, 100vw") }}</a>
 {%- endfor %}
 </div>
+{%- if flipbook %}
+{#- one photo at a time; site.js opens it from any [data-flip] link. Without JS the links open the image file. -#}
+<dialog class="flip" aria-label="{{ title }}, one photo at a time">
+<div class="flipbar"><span class="flipn sr" aria-live="polite"></span><button type="button" class="lnk" data-flip-close>[close]</button></div>
+<div class="flipstage"><div class="flippage"><img alt=""><dl class="flipmeta"></dl></div></div>
+<div class="flipfoot">
+<button type="button" data-flip-go="-1" aria-label="Previous photo">&lt;</button>
+<button type="button" data-flip-go="1" aria-label="Next photo">&gt;</button>
+</div>
+</dialog>
+{%- endif %}
 {%- endif %}
 
 {%- if process and process.length %}
