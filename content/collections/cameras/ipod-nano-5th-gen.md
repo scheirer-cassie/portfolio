@@ -8,5 +8,5 @@ film_exists: n/a
 og_price: $179
 adjusted_price: $280
 bought_for: gift
-source: Parents
+source: Parents - Hannukah Present
 ---
