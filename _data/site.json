@@ -1,5 +1,5 @@
 {
-  "live": false,
+  "live": true,
   "name": "Cass Scheirer",
   "tagline": [
     "Artist, designer, educator, & PhD student at NYU."
@@ -22,23 +22,5 @@
   "nav_years": [
     "design",
     "studio"
-  ],
-  "media": [
-    "image",
-    "object",
-    "environment",
-    "text"
-  ],
-  "themes": [
-    "gender & queerness",
-    "childhood & family",
-    "chance & control",
-    "intra/interpersonal psychology",
-    "perception & representation",
-    "science & technology",
-    "learning & teaching",
-    "creative expression",
-    "ritual & collecting",
-    "justice & activism"
   ]
 }
