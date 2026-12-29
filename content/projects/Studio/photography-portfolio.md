@@ -3,7 +3,7 @@ title: Photography portfolio
 listed: true
 categories:
   - studio
-start: 2014
+start: 1990
 years: ongoing
 summary: Selected analog and digital images.
 medium:
